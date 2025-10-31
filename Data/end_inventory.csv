@@ -1,0 +1,251 @@
+InventoryId,Store,City,Brand,Description,Size,onHand,Price,endDate
+I10013,CHI_03,Los Angeles,Nestle,Pure Life 1L,500ml,470,$1.95,2024-03-17
+I10004,HOU_04,Houston,Coca-Cola,Coke Zero 500ml,500ml,317,$10.91,2024-10-09
+I10026,PHI_06,Phoenix,RedBull,RedBull 250ml,1L,407,$6.46,2024-08-03
+I10011,SA_07,San Diego,Pepsi,Diet Pepsi 500ml,1L,289,$10.06,2024-05-23
+I10007,PHX_05,Los Angeles,Pepsi,Pepsi 500ml,500ml,334,$4.38,2024-12-25
+I10001,LA_02,San Antonio,Coca-Cola,Coke Classic 500ml,500ml,194,$10.83,2024-08-18
+I10015,NYC_01,New York,Unilever,Lifebuoy 250ml,250ml,359,$5.16,2024-04-03
+I10015,SA_07,Philadelphia,Unilever,Lifebuoy 250ml,250ml,289,$0.92,2024-03-17
+I10029,NYC_01,Houston,Monster,Monster 500ml,1L,108,$10.94,2024-11-16
+I10008,NYC_01,Los Angeles,Pepsi,Pepsi 500ml,1L,350,$1.82,2024-06-18
+I10018,NYC_01,Chicago,Kraft,Oreo Pack 200g,250ml,475,$4.38,2024-07-01
+I10006,CHI_03,San Antonio,Pepsi,Pepsi 500ml,250ml,475,$11.44,2024-03-10
+I10005,HOU_04,San Antonio,Coca-Cola,Coke Zero 500ml,1L,346,$11.45,2024-10-11
+I10012,CHI_03,Los Angeles,Nestle,Pure Life 1L,250ml,256,$7.22,2024-07-02
+I10003,SA_07,Houston,Coca-Cola,Coke Zero 500ml,250ml,429,$7.88,2024-03-11
+I10019,SA_07,Philadelphia,Kraft,Oreo Pack 200g,500ml,15,$5.82,2024-12-09
+I10025,SD_08,San Diego,RedBull,RedBull 250ml,500ml,116,$4.08,2024-07-18
+I10012,SA_07,Chicago,Nestle,Pure Life 1L,250ml,348,$4.48,2024-11-22
+I10012,LA_02,Phoenix,Nestle,Pure Life 1L,250ml,408,$8.33,2024-05-23
+I10002,LA_02,Phoenix,Coca-Cola,Coke Classic 500ml,1L,78,$9.23,2024-08-23
+I10025,CHI_03,San Antonio,RedBull,RedBull 250ml,500ml,162,$9.67,2024-07-04
+I10002,NYC_01,Phoenix,Coca-Cola,Coke Classic 500ml,1L,227,$9.64,2024-07-25
+I10008,LA_02,Chicago,Pepsi,Pepsi 500ml,1L,44,$1.82,2024-04-14
+I10014,SA_07,Los Angeles,Nestle,Pure Life 1L,1L,13,$6.34,2024-03-12
+I10017,LA_02,Philadelphia,Unilever,Lifebuoy 250ml,1L,442,$1.44,2024-08-01
+I10009,SA_07,San Antonio,Pepsi,Diet Pepsi 500ml,250ml,398,$6.95,2024-03-24
+I10028,HOU_04,Chicago,Monster,Monster 500ml,500ml,350,$5.75,2024-08-06
+I10004,PHX_05,Phoenix,Coca-Cola,Coke Zero 500ml,500ml,137,$10.74,2024-09-05
+I10002,CHI_03,San Antonio,Coca-Cola,Coke Classic 500ml,1L,141,$4.73,2024-08-10
+I10015,LA_02,Philadelphia,Unilever,Lifebuoy 250ml,250ml,128,$2.11,2024-05-24
+I10020,SD_08,Houston,Kraft,Oreo Pack 200g,1L,234,$2.40,2024-03-05
+I10009,NYC_01,San Antonio,Pepsi,Diet Pepsi 500ml,250ml,170,$9.33,2024-11-13
+I10025,PHI_06,San Diego,RedBull,RedBull 250ml,500ml,171,$7.72,2024-08-27
+I10026,CHI_03,Phoenix,RedBull,RedBull 250ml,1L,164,$1.93,2024-11-23
+I10006,SD_08,Philadelphia,Pepsi,Pepsi 500ml,250ml,90,$1.74,2024-08-11
+I10009,SD_08,Houston,Pepsi,Diet Pepsi 500ml,250ml,166,$8.65,2024-08-09
+I10026,SA_07,Philadelphia,RedBull,RedBull 250ml,1L,58,$1.61,2024-11-07
+I10018,CHI_03,New York,Kraft,Oreo Pack 200g,250ml,487,$10.00,2024-09-23
+I10006,SD_08,Phoenix,Pepsi,Pepsi 500ml,250ml,425,$8.71,2024-03-27
+I10027,SA_07,San Diego,Monster,Monster 500ml,250ml,71,$1.71,2024-12-10
+I10007,PHX_05,Chicago,Pepsi,Pepsi 500ml,500ml,366,$1.75,2024-08-26
+I10012,LA_02,San Diego,Nestle,Pure Life 1L,250ml,306,$11.85,2024-09-19
+I10012,SA_07,New York,Nestle,Pure Life 1L,250ml,404,$4.99,2024-07-23
+I10028,LA_02,Los Angeles,Monster,Monster 500ml,500ml,393,$4.95,2024-05-22
+I10021,PHI_06,Chicago,P&G,Tide 1kg,250ml,331,$9.90,2024-11-02
+I10018,SA_07,Philadelphia,Kraft,Oreo Pack 200g,250ml,494,$11.41,2024-08-04
+I10000,LA_02,Phoenix,Coca-Cola,Coke Classic 500ml,250ml,113,$11.84,2024-10-24
+I10016,HOU_04,San Diego,Unilever,Lifebuoy 250ml,500ml,191,$9.24,2024-08-15
+I10024,CHI_03,Philadelphia,RedBull,RedBull 250ml,250ml,12,$5.01,2024-09-04
+I10009,SA_07,Los Angeles,Pepsi,Diet Pepsi 500ml,250ml,59,$1.74,2024-04-12
+I10009,PHI_06,San Diego,Pepsi,Diet Pepsi 500ml,250ml,401,$9.50,2024-05-17
+I10015,PHI_06,San Diego,Unilever,Lifebuoy 250ml,250ml,49,$7.05,2024-09-24
+I10022,SD_08,Philadelphia,P&G,Tide 1kg,500ml,34,$5.55,2024-06-02
+I10025,LA_02,New York,RedBull,RedBull 250ml,500ml,434,$10.95,2024-07-21
+I10003,CHI_03,Houston,Coca-Cola,Coke Zero 500ml,250ml,264,$2.05,2024-04-18
+I10005,PHI_06,San Antonio,Coca-Cola,Coke Zero 500ml,1L,490,$6.32,2024-09-08
+I10025,SA_07,Chicago,RedBull,RedBull 250ml,500ml,95,$0.93,2024-12-22
+I10013,SA_07,New York,Nestle,Pure Life 1L,500ml,377,$6.05,2024-11-07
+I10014,SA_07,San Antonio,Nestle,Pure Life 1L,1L,2,$1.43,2024-05-07
+I10008,LA_02,Los Angeles,Pepsi,Pepsi 500ml,1L,409,$2.13,2024-10-06
+I10011,PHI_06,Houston,Pepsi,Diet Pepsi 500ml,1L,234,$2.12,2024-03-09
+I10021,SD_08,Philadelphia,P&G,Tide 1kg,250ml,305,$8.07,2024-08-20
+I10012,LA_02,Philadelphia,Nestle,Pure Life 1L,250ml,180,$9.16,2024-09-20
+I10005,PHX_05,Los Angeles,Coca-Cola,Coke Zero 500ml,1L,344,$7.33,2024-04-11
+I10003,HOU_04,Phoenix,Coca-Cola,Coke Zero 500ml,250ml,59,$11.58,2024-04-12
+I10022,CHI_03,San Antonio,P&G,Tide 1kg,500ml,214,$5.00,2024-11-05
+I10018,SA_07,San Antonio,Kraft,Oreo Pack 200g,250ml,95,$4.00,2024-09-21
+I10017,CHI_03,Chicago,Unilever,Lifebuoy 250ml,1L,250,$10.53,2024-06-05
+I10005,PHI_06,San Diego,Coca-Cola,Coke Zero 500ml,1L,317,$3.30,2024-02-28
+I10011,NYC_01,San Diego,Pepsi,Diet Pepsi 500ml,1L,69,$11.59,2024-05-27
+I10012,SD_08,San Antonio,Nestle,Pure Life 1L,250ml,350,$0.94,2024-09-14
+I10022,SD_08,San Diego,P&G,Tide 1kg,500ml,85,$11.66,2024-03-19
+I10000,HOU_04,Phoenix,Coca-Cola,Coke Classic 500ml,250ml,16,$1.28,2024-06-08
+I10017,PHX_05,Chicago,Unilever,Lifebuoy 250ml,1L,399,$10.78,2024-09-19
+I10023,SD_08,Los Angeles,P&G,Tide 1kg,1L,293,$6.71,2024-03-09
+I10024,PHI_06,New York,RedBull,RedBull 250ml,250ml,389,$11.92,2024-09-18
+I10006,SA_07,Los Angeles,Pepsi,Pepsi 500ml,250ml,376,$1.63,2024-12-25
+I10007,PHX_05,New York,Pepsi,Pepsi 500ml,500ml,230,$7.00,2024-06-12
+I10027,LA_02,San Diego,Monster,Monster 500ml,250ml,443,$11.66,2024-03-25
+I10025,HOU_04,Houston,RedBull,RedBull 250ml,500ml,415,$6.66,2024-11-23
+I10011,SA_07,Chicago,Pepsi,Diet Pepsi 500ml,1L,315,$7.85,2024-04-26
+I10006,HOU_04,New York,Pepsi,Pepsi 500ml,250ml,291,$8.59,2024-07-18
+I10008,CHI_03,Philadelphia,Pepsi,Pepsi 500ml,1L,360,$5.89,2024-06-10
+I10018,PHX_05,Los Angeles,Kraft,Oreo Pack 200g,250ml,69,$7.83,2024-08-02
+I10008,CHI_03,Chicago,Pepsi,Pepsi 500ml,1L,127,$7.34,2024-04-23
+I10010,HOU_04,San Antonio,Pepsi,Diet Pepsi 500ml,500ml,250,$10.89,2024-04-19
+I10020,PHX_05,San Antonio,Kraft,Oreo Pack 200g,1L,192,$1.31,2024-09-03
+I10020,LA_02,San Antonio,Kraft,Oreo Pack 200g,1L,263,$3.95,2024-06-23
+I10029,PHI_06,San Diego,Monster,Monster 500ml,1L,486,$11.44,2024-09-11
+I10018,NYC_01,Los Angeles,Kraft,Oreo Pack 200g,250ml,374,$10.77,2024-09-21
+I10021,PHI_06,Los Angeles,P&G,Tide 1kg,250ml,407,$5.90,2024-10-13
+I10006,SA_07,Houston,Pepsi,Pepsi 500ml,250ml,253,$7.75,2024-06-11
+I10026,PHX_05,Philadelphia,RedBull,RedBull 250ml,1L,280,$3.91,2024-11-05
+I10018,SD_08,Philadelphia,Kraft,Oreo Pack 200g,250ml,457,$2.91,2024-12-25
+I10001,NYC_01,Los Angeles,Coca-Cola,Coke Classic 500ml,500ml,320,$5.99,2024-09-01
+I10003,CHI_03,San Diego,Coca-Cola,Coke Zero 500ml,250ml,233,$4.76,2024-02-14
+I10006,CHI_03,Phoenix,Pepsi,Pepsi 500ml,250ml,81,$7.34,2024-06-03
+I10020,PHI_06,Phoenix,Kraft,Oreo Pack 200g,1L,42,$1.67,2024-07-22
+I10028,CHI_03,New York,Monster,Monster 500ml,500ml,202,$11.71,2024-12-10
+I10023,HOU_04,San Antonio,P&G,Tide 1kg,1L,335,$11.85,2024-03-23
+I10003,NYC_01,Houston,Coca-Cola,Coke Zero 500ml,250ml,244,$8.62,2024-03-05
+I10018,HOU_04,San Diego,Kraft,Oreo Pack 200g,250ml,4,$6.80,2024-02-23
+I10010,LA_02,San Antonio,Pepsi,Diet Pepsi 500ml,500ml,355,$4.27,2024-04-16
+I10002,HOU_04,San Antonio,Coca-Cola,Coke Classic 500ml,1L,45,$9.91,2024-03-04
+I10010,PHI_06,Phoenix,Pepsi,Diet Pepsi 500ml,500ml,70,$8.47,2024-08-25
+I10026,CHI_03,Chicago,RedBull,RedBull 250ml,1L,35,$2.62,2024-10-19
+I10000,CHI_03,San Diego,Coca-Cola,Coke Classic 500ml,250ml,179,$11.00,2024-05-21
+I10023,CHI_03,San Antonio,P&G,Tide 1kg,1L,315,$10.01,2024-12-15
+I10027,HOU_04,Los Angeles,Monster,Monster 500ml,250ml,459,$11.44,2024-03-05
+I10024,LA_02,San Antonio,RedBull,RedBull 250ml,250ml,179,$8.93,2024-08-11
+I10025,CHI_03,Houston,RedBull,RedBull 250ml,500ml,141,$7.67,2024-12-03
+I10007,PHX_05,New York,Pepsi,Pepsi 500ml,500ml,434,$5.48,2024-12-10
+I10006,HOU_04,San Antonio,Pepsi,Pepsi 500ml,250ml,151,$11.25,2024-12-02
+I10025,HOU_04,San Diego,RedBull,RedBull 250ml,500ml,197,$10.50,2024-03-08
+I10015,LA_02,New York,Unilever,Lifebuoy 250ml,250ml,184,$1.31,2024-07-05
+I10012,SA_07,Philadelphia,Nestle,Pure Life 1L,250ml,279,$1.10,2024-12-06
+I10024,SD_08,Los Angeles,RedBull,RedBull 250ml,250ml,8,$5.02,2024-11-03
+I10000,PHX_05,Houston,Coca-Cola,Coke Classic 500ml,250ml,20,$9.88,2024-02-26
+I10012,PHX_05,San Antonio,Nestle,Pure Life 1L,250ml,216,$11.86,2024-08-03
+I10020,CHI_03,Phoenix,Kraft,Oreo Pack 200g,1L,42,$2.48,2024-06-03
+I10016,HOU_04,Chicago,Unilever,Lifebuoy 250ml,500ml,274,$7.45,2024-07-13
+I10018,LA_02,Phoenix,Kraft,Oreo Pack 200g,250ml,357,$5.07,2024-08-24
+I10027,HOU_04,New York,Monster,Monster 500ml,250ml,125,$11.66,2024-03-14
+I10003,SD_08,New York,Coca-Cola,Coke Zero 500ml,250ml,158,$10.23,2024-12-24
+I10021,CHI_03,Los Angeles,P&G,Tide 1kg,250ml,6,$10.19,2024-04-23
+I10000,CHI_03,San Diego,Coca-Cola,Coke Classic 500ml,250ml,487,$6.05,2024-07-17
+I10016,PHX_05,Chicago,Unilever,Lifebuoy 250ml,500ml,190,$5.45,2024-04-24
+I10024,PHX_05,Los Angeles,RedBull,RedBull 250ml,250ml,394,$3.86,2024-02-11
+I10025,SA_07,Phoenix,RedBull,RedBull 250ml,500ml,268,$1.43,2024-03-09
+I10022,LA_02,San Diego,P&G,Tide 1kg,500ml,233,$10.48,2024-10-12
+I10001,SD_08,Chicago,Coca-Cola,Coke Classic 500ml,500ml,188,$9.90,2024-04-09
+I10024,LA_02,Los Angeles,RedBull,RedBull 250ml,250ml,116,$12.00,2024-10-01
+I10001,NYC_01,Houston,Coca-Cola,Coke Classic 500ml,500ml,23,$11.96,2024-09-12
+I10012,CHI_03,Chicago,Nestle,Pure Life 1L,250ml,476,$7.02,2024-02-18
+I10025,SA_07,Houston,RedBull,RedBull 250ml,500ml,164,$9.41,2024-05-14
+I10029,PHI_06,Phoenix,Monster,Monster 500ml,1L,422,$11.38,2024-03-19
+I10011,LA_02,New York,Pepsi,Diet Pepsi 500ml,1L,91,$10.32,2024-05-26
+I10016,NYC_01,San Antonio,Unilever,Lifebuoy 250ml,500ml,35,$3.57,2024-09-28
+I10009,PHX_05,Philadelphia,Pepsi,Diet Pepsi 500ml,250ml,44,$5.85,2024-10-15
+I10000,PHI_06,Houston,Coca-Cola,Coke Classic 500ml,250ml,149,$2.25,2024-11-26
+I10009,HOU_04,San Diego,Pepsi,Diet Pepsi 500ml,250ml,188,$11.49,2024-11-16
+I10024,HOU_04,Houston,RedBull,RedBull 250ml,250ml,77,$7.59,2024-02-14
+I10000,HOU_04,Philadelphia,Coca-Cola,Coke Classic 500ml,250ml,325,$3.36,2024-02-11
+I10000,SA_07,Phoenix,Coca-Cola,Coke Classic 500ml,250ml,53,$8.32,2024-05-17
+I10007,SA_07,San Diego,Pepsi,Pepsi 500ml,500ml,492,$7.72,2024-02-05
+I10022,PHX_05,Los Angeles,P&G,Tide 1kg,500ml,22,$4.81,2024-05-28
+I10016,SA_07,Philadelphia,Unilever,Lifebuoy 250ml,500ml,234,$2.07,2024-03-19
+I10003,CHI_03,San Antonio,Coca-Cola,Coke Zero 500ml,250ml,38,$8.32,2024-11-19
+I10001,SA_07,Chicago,Coca-Cola,Coke Classic 500ml,500ml,121,$6.63,2024-06-09
+I10027,PHI_06,San Antonio,Monster,Monster 500ml,250ml,358,$9.45,2024-07-11
+I10014,PHX_05,Houston,Nestle,Pure Life 1L,1L,38,$6.63,2024-05-05
+I10024,LA_02,Chicago,RedBull,RedBull 250ml,250ml,54,$10.34,2024-04-15
+I10014,PHI_06,San Antonio,Nestle,Pure Life 1L,1L,61,$6.98,2024-10-12
+I10024,HOU_04,San Diego,RedBull,RedBull 250ml,250ml,157,$7.08,2024-09-09
+I10027,LA_02,Los Angeles,Monster,Monster 500ml,250ml,80,$10.62,2024-12-10
+I10026,NYC_01,Houston,RedBull,RedBull 250ml,1L,427,$5.32,2024-07-05
+I10002,HOU_04,Philadelphia,Coca-Cola,Coke Classic 500ml,1L,202,$2.30,2024-10-02
+I10021,PHX_05,Phoenix,P&G,Tide 1kg,250ml,419,$1.12,2024-04-01
+I10012,SD_08,Houston,Nestle,Pure Life 1L,250ml,48,$9.26,2024-09-04
+I10025,CHI_03,Los Angeles,RedBull,RedBull 250ml,500ml,6,$7.75,2024-02-27
+I10024,HOU_04,Chicago,RedBull,RedBull 250ml,250ml,101,$8.69,2024-08-12
+I10021,LA_02,Phoenix,P&G,Tide 1kg,250ml,469,$3.19,2024-03-01
+I10002,HOU_04,San Diego,Coca-Cola,Coke Classic 500ml,1L,414,$2.33,2024-04-03
+I10028,PHI_06,Los Angeles,Monster,Monster 500ml,500ml,21,$0.96,2024-09-02
+I10005,SA_07,San Antonio,Coca-Cola,Coke Zero 500ml,1L,254,$4.73,2024-02-13
+I10021,SA_07,Chicago,P&G,Tide 1kg,250ml,181,$7.41,2024-05-06
+I10008,PHX_05,San Diego,Pepsi,Pepsi 500ml,1L,452,$5.19,2024-04-02
+I10019,HOU_04,Phoenix,Kraft,Oreo Pack 200g,500ml,255,$5.70,2024-08-18
+I10015,NYC_01,Los Angeles,Unilever,Lifebuoy 250ml,250ml,143,$10.93,2024-08-05
+I10013,HOU_04,Houston,Nestle,Pure Life 1L,500ml,322,$4.70,2024-10-26
+I10000,SA_07,Philadelphia,Coca-Cola,Coke Classic 500ml,250ml,245,$6.56,2024-10-26
+I10015,PHI_06,Philadelphia,Unilever,Lifebuoy 250ml,250ml,198,$9.58,2024-06-06
+I10000,PHI_06,Houston,Coca-Cola,Coke Classic 500ml,250ml,15,$5.24,2024-06-02
+I10025,SD_08,Philadelphia,RedBull,RedBull 250ml,500ml,392,$7.77,2024-11-08
+I10005,LA_02,Houston,Coca-Cola,Coke Zero 500ml,1L,336,$10.46,2024-05-09
+I10017,NYC_01,Houston,Unilever,Lifebuoy 250ml,1L,294,$11.43,2024-08-12
+I10029,CHI_03,Chicago,Monster,Monster 500ml,1L,121,$2.45,2024-11-11
+I10025,PHI_06,New York,RedBull,RedBull 250ml,500ml,360,$11.18,2024-07-19
+I10018,CHI_03,Houston,Kraft,Oreo Pack 200g,250ml,428,$6.31,2024-09-18
+I10009,CHI_03,San Diego,Pepsi,Diet Pepsi 500ml,250ml,19,$3.69,2024-03-02
+I10007,HOU_04,New York,Pepsi,Pepsi 500ml,500ml,269,$5.94,2024-09-01
+I10010,HOU_04,Chicago,Pepsi,Diet Pepsi 500ml,500ml,174,$11.78,2024-04-26
+I10027,PHI_06,New York,Monster,Monster 500ml,250ml,11,$6.32,2024-04-19
+I10022,CHI_03,Los Angeles,P&G,Tide 1kg,500ml,433,$4.48,2024-10-28
+I10011,LA_02,Philadelphia,Pepsi,Diet Pepsi 500ml,1L,360,$7.89,2024-12-13
+I10018,LA_02,Philadelphia,Kraft,Oreo Pack 200g,250ml,154,$3.49,2024-07-05
+I10005,SA_07,San Diego,Coca-Cola,Coke Zero 500ml,1L,332,$1.65,2024-07-06
+I10022,PHI_06,Houston,P&G,Tide 1kg,500ml,340,$2.24,2024-11-27
+I10005,SA_07,Phoenix,Coca-Cola,Coke Zero 500ml,1L,375,$2.23,2024-06-05
+I10005,NYC_01,San Antonio,Coca-Cola,Coke Zero 500ml,1L,435,$2.50,2024-11-02
+I10005,PHI_06,Houston,Coca-Cola,Coke Zero 500ml,1L,327,$2.35,2024-11-04
+I10029,SD_08,Chicago,Monster,Monster 500ml,1L,169,$7.98,2024-03-08
+I10011,PHI_06,Chicago,Pepsi,Diet Pepsi 500ml,1L,325,$2.84,2024-03-27
+I10022,PHI_06,San Diego,P&G,Tide 1kg,500ml,5,$4.67,2024-06-07
+I10007,LA_02,Philadelphia,Pepsi,Pepsi 500ml,500ml,131,$10.84,2024-03-24
+I10000,NYC_01,San Antonio,Coca-Cola,Coke Classic 500ml,250ml,224,$6.11,2024-08-06
+I10028,SA_07,San Diego,Monster,Monster 500ml,500ml,451,$8.28,2024-08-12
+I10017,SA_07,Los Angeles,Unilever,Lifebuoy 250ml,1L,424,$2.73,2024-09-26
+I10027,HOU_04,Chicago,Monster,Monster 500ml,250ml,231,$2.95,2024-03-26
+I10027,NYC_01,Phoenix,Monster,Monster 500ml,250ml,10,$1.26,2024-07-09
+I10003,LA_02,Philadelphia,Coca-Cola,Coke Zero 500ml,250ml,87,$2.69,2024-08-06
+I10023,LA_02,Los Angeles,P&G,Tide 1kg,1L,173,$3.92,2024-11-20
+I10028,SD_08,New York,Monster,Monster 500ml,500ml,220,$2.78,2024-12-06
+I10019,SA_07,Chicago,Kraft,Oreo Pack 200g,500ml,27,$1.79,2024-03-11
+I10006,HOU_04,San Antonio,Pepsi,Pepsi 500ml,250ml,356,$2.15,2024-10-24
+I10029,PHX_05,Phoenix,Monster,Monster 500ml,1L,152,$5.96,2024-05-04
+I10001,SA_07,San Diego,Coca-Cola,Coke Classic 500ml,500ml,78,$3.11,2024-02-12
+I10000,SA_07,Los Angeles,Coca-Cola,Coke Classic 500ml,250ml,150,$4.88,2024-12-21
+I10019,SD_08,Houston,Kraft,Oreo Pack 200g,500ml,49,$6.44,2024-02-07
+I10005,PHX_05,Los Angeles,Coca-Cola,Coke Zero 500ml,1L,242,$8.53,2024-03-10
+I10025,SA_07,San Diego,RedBull,RedBull 250ml,500ml,250,$1.24,2024-12-09
+I10002,SA_07,Chicago,Coca-Cola,Coke Classic 500ml,1L,189,$9.75,2024-08-12
+I10005,SD_08,New York,Coca-Cola,Coke Zero 500ml,1L,134,$7.83,2024-09-15
+I10008,HOU_04,Phoenix,Pepsi,Pepsi 500ml,1L,288,$1.72,2024-02-05
+I10024,LA_02,Los Angeles,RedBull,RedBull 250ml,250ml,342,$10.58,2024-07-26
+I10017,SA_07,Houston,Unilever,Lifebuoy 250ml,1L,283,$11.11,2024-02-27
+I10012,SA_07,San Diego,Nestle,Pure Life 1L,250ml,293,$1.48,2024-05-16
+I10009,LA_02,San Antonio,Pepsi,Diet Pepsi 500ml,250ml,462,$3.90,2024-02-17
+I10018,CHI_03,Los Angeles,Kraft,Oreo Pack 200g,250ml,486,$9.83,2024-09-06
+I10005,HOU_04,Houston,Coca-Cola,Coke Zero 500ml,1L,64,$9.18,2024-02-14
+I10002,SA_07,Houston,Coca-Cola,Coke Classic 500ml,1L,421,$2.87,2024-12-05
+I10026,PHX_05,Philadelphia,RedBull,RedBull 250ml,1L,466,$3.14,2024-03-03
+I10012,SA_07,Philadelphia,Nestle,Pure Life 1L,250ml,438,$4.95,2024-06-17
+I10014,NYC_01,San Antonio,Nestle,Pure Life 1L,1L,57,$6.23,2024-08-05
+I10004,LA_02,Los Angeles,Coca-Cola,Coke Zero 500ml,500ml,288,$7.72,2024-03-26
+I10009,PHI_06,San Antonio,Pepsi,Diet Pepsi 500ml,250ml,135,$4.93,2024-08-21
+I10015,SD_08,New York,Unilever,Lifebuoy 250ml,250ml,88,$5.98,2024-06-13
+I10004,SA_07,New York,Coca-Cola,Coke Zero 500ml,500ml,202,$9.17,2024-07-23
+I10007,NYC_01,San Diego,Pepsi,Pepsi 500ml,500ml,471,$1.21,2024-06-12
+I10000,PHI_06,Phoenix,Coca-Cola,Coke Classic 500ml,250ml,159,$3.63,2024-06-27
+I10015,LA_02,Houston,Unilever,Lifebuoy 250ml,250ml,68,$8.79,2024-06-24
+I10014,PHI_06,Phoenix,Nestle,Pure Life 1L,1L,373,$10.83,2024-08-20
+I10020,LA_02,Houston,Kraft,Oreo Pack 200g,1L,226,$6.53,2024-05-27
+I10013,SD_08,Philadelphia,Nestle,Pure Life 1L,500ml,420,$6.76,2024-02-17
+I10025,CHI_03,Los Angeles,RedBull,RedBull 250ml,500ml,159,$2.00,2024-10-13
+I10004,NYC_01,Chicago,Coca-Cola,Coke Zero 500ml,500ml,98,$5.81,2024-05-27
+I10001,HOU_04,New York,Coca-Cola,Coke Classic 500ml,500ml,233,$6.77,2024-02-12
+I10022,HOU_04,Phoenix,P&G,Tide 1kg,500ml,188,$3.52,2024-09-17
+I10012,LA_02,New York,Nestle,Pure Life 1L,250ml,123,$3.82,2024-07-16
+I10019,SD_08,Chicago,Kraft,Oreo Pack 200g,500ml,491,$5.03,2024-09-19
+I10017,PHI_06,Philadelphia,Unilever,Lifebuoy 250ml,1L,83,$1.02,2024-06-24
+I10026,LA_02,Phoenix,RedBull,RedBull 250ml,1L,14,$4.41,2024-08-02
+I10005,HOU_04,Houston,Coca-Cola,Coke Zero 500ml,1L,331,$3.17,2024-05-22
+I10006,PHX_05,San Antonio,Pepsi,Pepsi 500ml,250ml,262,$4.47,2024-02-28
+I10024,NYC_01,San Diego,RedBull,RedBull 250ml,250ml,466,$2.14,2024-04-21
+I10005,NYC_01,Houston,Coca-Cola,Coke Zero 500ml,1L,129,$10.77,2024-11-26
+I10009,PHX_05,San Antonio,Pepsi,Diet Pepsi 500ml,250ml,458,$7.45,2024-08-28
+I10011,SD_08,Phoenix,Pepsi,Diet Pepsi 500ml,1L,111,$8.41,2024-09-10
+I10021,SA_07,Los Angeles,P&G,Tide 1kg,250ml,3,$9.64,2024-10-22
+I10026,PHI_06,Phoenix,RedBull,RedBull 250ml,1L,152,$6.38,2024-12-04

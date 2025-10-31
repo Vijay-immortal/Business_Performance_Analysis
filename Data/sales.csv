@@ -1,0 +1,501 @@
+InventoryId,Store,Brand,Description,Size,SalesQuantity,SalesDollars,SalesPrice,SalesDate,Volume,Classification,ExciseTax,VendorNo,VendorName
+I10015,LA_02,Unilever,Lifebuoy 250ml,250ml,11,$22.33,$2.03,2024-05-21,250ml,Personal Care,$1.65,V005,Central Wholesale
+I10008,PHX_05,Pepsi,Pepsi 500ml,1L,7,$56.21,$8.03,2024-03-17,1L,Snack,$5.31,V001,Global Beverages Inc.
+I10025,SA_07,RedBull,RedBull 250ml,500ml,22,$135.74,$6.17,2024-06-12,500ml,Snack,$4.45,V001,Global Beverages Inc.
+I10020,SD_08,Kraft,Oreo Pack 200g,1L,10,$44.00,$4.40,2024-05-12,1L,Household,$2.48,V007,Oceanic Vendors
+I10012,NYC_01,Nestle,Pure Life 1L,250ml,19,$166.06,$8.74,2024-12-28,250ml,Snack,$12.80,V006,NorthStar Imports
+I10023,HOU_04,P&G,Tide 1kg,1L,22,$115.72,$5.26,2024-09-30,1L,Household,$13.73,V006,NorthStar Imports
+I10016,PHX_05,Unilever,Lifebuoy 250ml,500ml,28,$231.28,$8.26,2024-03-28,500ml,Snack,$10.11,V005,Central Wholesale
+I10003,SD_08,Coca-Cola,Coke Zero 500ml,250ml,5,$11.05,$2.21,2024-05-12,250ml,Snack,$0.39,V006,NorthStar Imports
+I10020,LA_02,Kraft,Oreo Pack 200g,1L,8,$31.52,$3.94,2024-06-30,1L,Snack,$1.14,V005,Central Wholesale
+I10013,PHI_06,Nestle,Pure Life 1L,500ml,12,$38.76,$3.23,2024-05-13,500ml,Personal Care,$1.88,V008,Summit Traders
+I10027,LA_02,Monster,Monster 500ml,250ml,16,$49.12,$3.07,2024-01-28,250ml,Beverage,$5.39,V008,Summit Traders
+I10028,HOU_04,Monster,Monster 500ml,500ml,17,$33.15,$1.95,2024-03-02,500ml,Household,$2.40,V005,Central Wholesale
+I10013,NYC_01,Nestle,Pure Life 1L,500ml,28,$165.48,$5.91,2024-03-18,500ml,Snack,$19.57,V004,Prime Suppliers
+I10010,SA_07,Pepsi,Diet Pepsi 500ml,500ml,19,$44.27,$2.33,2024-08-22,500ml,Snack,$2.65,V006,NorthStar Imports
+I10027,CHI_03,Monster,Monster 500ml,250ml,25,$315.50,$12.62,2024-02-11,250ml,Household,$33.62,V006,NorthStar Imports
+I10020,CHI_03,Kraft,Oreo Pack 200g,1L,11,$118.69,$10.79,2024-11-20,1L,Beverage,$5.43,V001,Global Beverages Inc.
+I10014,PHX_05,Nestle,Pure Life 1L,1L,7,$21.28,$3.04,2024-03-27,1L,Snack,$1.85,V008,Summit Traders
+I10025,LA_02,RedBull,RedBull 250ml,500ml,5,$60.70,$12.14,2024-11-10,500ml,Household,$4.59,V007,Oceanic Vendors
+I10012,SA_07,Nestle,Pure Life 1L,250ml,16,$125.60,$7.85,2024-07-15,250ml,Beverage,$6.03,V001,Global Beverages Inc.
+I10017,HOU_04,Unilever,Lifebuoy 250ml,1L,24,$245.28,$10.22,2024-07-10,1L,Beverage,$9.49,V006,NorthStar Imports
+I10024,HOU_04,RedBull,RedBull 250ml,250ml,1,$4.87,$4.87,2024-12-12,250ml,Beverage,$0.30,V004,Prime Suppliers
+I10007,PHI_06,Pepsi,Pepsi 500ml,500ml,10,$70.80,$7.08,2024-03-07,500ml,Beverage,$3.13,V007,Oceanic Vendors
+I10016,PHX_05,Unilever,Lifebuoy 250ml,500ml,6,$14.22,$2.37,2024-02-03,500ml,Beverage,$1.15,V005,Central Wholesale
+I10009,SD_08,Pepsi,Diet Pepsi 500ml,250ml,24,$106.80,$4.45,2024-09-23,250ml,Personal Care,$8.34,V007,Oceanic Vendors
+I10028,CHI_03,Monster,Monster 500ml,500ml,11,$31.24,$2.84,2024-09-07,500ml,Personal Care,$2.13,V004,Prime Suppliers
+I10005,SA_07,Coca-Cola,Coke Zero 500ml,1L,1,$7.38,$7.38,2024-04-26,1L,Snack,$0.19,V003,Apex Distributors
+I10006,NYC_01,Pepsi,Pepsi 500ml,250ml,19,$95.57,$5.03,2024-09-15,250ml,Snack,$3.20,V002,Continental Foods Ltd.
+I10011,NYC_01,Pepsi,Diet Pepsi 500ml,1L,13,$22.75,$1.75,2024-11-23,1L,Personal Care,$2.71,V001,Global Beverages Inc.
+I10019,NYC_01,Kraft,Oreo Pack 200g,500ml,22,$106.92,$4.86,2024-02-25,500ml,Beverage,$10.80,V001,Global Beverages Inc.
+I10022,LA_02,P&G,Tide 1kg,500ml,14,$56.70,$4.05,2024-08-15,500ml,Household,$5.00,V002,Continental Foods Ltd.
+I10017,PHX_05,Unilever,Lifebuoy 250ml,1L,16,$161.76,$10.11,2024-12-25,1L,Snack,$12.87,V004,Prime Suppliers
+I10022,NYC_01,P&G,Tide 1kg,500ml,10,$66.50,$6.65,2024-08-03,500ml,Beverage,$4.07,V005,Central Wholesale
+I10019,CHI_03,Kraft,Oreo Pack 200g,500ml,14,$72.52,$5.18,2024-02-23,500ml,Beverage,$8.19,V005,Central Wholesale
+I10003,LA_02,Coca-Cola,Coke Zero 500ml,250ml,16,$175.36,$10.96,2024-04-11,250ml,Snack,$20.43,V005,Central Wholesale
+I10026,HOU_04,RedBull,RedBull 250ml,1L,12,$29.76,$2.48,2024-12-26,1L,Household,$2.77,V005,Central Wholesale
+I10005,NYC_01,Coca-Cola,Coke Zero 500ml,1L,18,$220.50,$12.25,2024-09-11,1L,Snack,$8.41,V008,Summit Traders
+I10010,HOU_04,Pepsi,Diet Pepsi 500ml,500ml,1,$1.79,$1.79,2024-01-07,500ml,Beverage,$0.17,V002,Continental Foods Ltd.
+I10026,SD_08,RedBull,RedBull 250ml,1L,5,$39.40,$7.88,2024-02-16,1L,Beverage,$4.10,V002,Continental Foods Ltd.
+I10028,PHX_05,Monster,Monster 500ml,500ml,21,$56.07,$2.67,2024-04-28,500ml,Household,$5.58,V005,Central Wholesale
+I10008,SD_08,Pepsi,Pepsi 500ml,1L,2,$6.82,$3.41,2024-02-21,1L,Snack,$0.25,V001,Global Beverages Inc.
+I10027,PHX_05,Monster,Monster 500ml,250ml,12,$35.52,$2.96,2024-12-12,250ml,Personal Care,$3.60,V007,Oceanic Vendors
+I10023,LA_02,P&G,Tide 1kg,1L,4,$35.88,$8.97,2024-01-24,1L,Beverage,$2.59,V003,Apex Distributors
+I10021,CHI_03,P&G,Tide 1kg,250ml,11,$58.30,$5.30,2024-07-02,250ml,Household,$6.28,V005,Central Wholesale
+I10028,LA_02,Monster,Monster 500ml,500ml,12,$68.40,$5.70,2024-06-24,500ml,Snack,$6.95,V002,Continental Foods Ltd.
+I10012,SA_07,Nestle,Pure Life 1L,250ml,15,$93.90,$6.26,2024-05-19,250ml,Household,$5.42,V008,Summit Traders
+I10025,SA_07,RedBull,RedBull 250ml,500ml,21,$137.34,$6.54,2024-03-26,500ml,Beverage,$6.89,V003,Apex Distributors
+I10022,NYC_01,P&G,Tide 1kg,500ml,28,$278.88,$9.96,2024-03-22,500ml,Beverage,$19.60,V007,Oceanic Vendors
+I10029,SD_08,Monster,Monster 500ml,1L,26,$98.28,$3.78,2024-10-18,1L,Household,$10.81,V003,Apex Distributors
+I10019,SA_07,Kraft,Oreo Pack 200g,500ml,25,$140.00,$5.60,2024-07-02,500ml,Beverage,$10.41,V003,Apex Distributors
+I10015,SD_08,Unilever,Lifebuoy 250ml,250ml,4,$47.48,$11.87,2024-07-29,250ml,Household,$3.91,V001,Global Beverages Inc.
+I10002,PHX_05,Coca-Cola,Coke Classic 500ml,1L,21,$50.19,$2.39,2024-06-09,1L,Beverage,$5.72,V004,Prime Suppliers
+I10021,PHI_06,P&G,Tide 1kg,250ml,17,$144.84,$8.52,2024-09-24,250ml,Beverage,$7.75,V007,Oceanic Vendors
+I10021,HOU_04,P&G,Tide 1kg,250ml,16,$42.56,$2.66,2024-06-26,250ml,Household,$4.23,V003,Apex Distributors
+I10026,NYC_01,RedBull,RedBull 250ml,1L,1,$8.43,$8.43,2024-11-25,1L,Snack,$0.62,V008,Summit Traders
+I10027,SD_08,Monster,Monster 500ml,250ml,28,$328.16,$11.72,2024-03-25,250ml,Beverage,$32.44,V008,Summit Traders
+I10010,HOU_04,Pepsi,Diet Pepsi 500ml,500ml,11,$30.91,$2.81,2024-05-22,500ml,Beverage,$1.58,V004,Prime Suppliers
+I10017,SA_07,Unilever,Lifebuoy 250ml,1L,13,$51.61,$3.97,2024-04-30,1L,Beverage,$4.87,V008,Summit Traders
+I10014,SD_08,Nestle,Pure Life 1L,1L,3,$4.17,$1.39,2024-09-12,1L,Household,$0.32,V006,NorthStar Imports
+I10003,SD_08,Coca-Cola,Coke Zero 500ml,250ml,24,$243.36,$10.14,2024-11-30,250ml,Beverage,$26.20,V002,Continental Foods Ltd.
+I10012,SA_07,Nestle,Pure Life 1L,250ml,2,$10.18,$5.09,2024-10-12,250ml,Beverage,$1.04,V002,Continental Foods Ltd.
+I10025,PHX_05,RedBull,RedBull 250ml,500ml,29,$67.28,$2.32,2024-09-17,500ml,Snack,$7.04,V008,Summit Traders
+I10010,PHI_06,Pepsi,Diet Pepsi 500ml,500ml,27,$68.04,$2.52,2024-01-28,500ml,Snack,$4.06,V008,Summit Traders
+I10010,SD_08,Pepsi,Diet Pepsi 500ml,500ml,23,$242.88,$10.56,2024-12-02,500ml,Personal Care,$8.50,V008,Summit Traders
+I10003,LA_02,Coca-Cola,Coke Zero 500ml,250ml,25,$93.50,$3.74,2024-12-03,250ml,Snack,$8.62,V001,Global Beverages Inc.
+I10010,PHI_06,Pepsi,Diet Pepsi 500ml,500ml,27,$260.01,$9.63,2024-11-20,500ml,Personal Care,$21.87,V006,NorthStar Imports
+I10022,LA_02,P&G,Tide 1kg,500ml,2,$18.64,$9.32,2024-03-25,500ml,Household,$1.38,V003,Apex Distributors
+I10026,SA_07,RedBull,RedBull 250ml,1L,4,$16.04,$4.01,2024-05-10,1L,Snack,$0.88,V004,Prime Suppliers
+I10003,SA_07,Coca-Cola,Coke Zero 500ml,250ml,7,$22.19,$3.17,2024-08-22,250ml,Snack,$2.46,V006,NorthStar Imports
+I10003,SA_07,Coca-Cola,Coke Zero 500ml,250ml,2,$15.98,$7.99,2024-11-20,250ml,Beverage,$0.96,V008,Summit Traders
+I10014,CHI_03,Nestle,Pure Life 1L,1L,16,$104.48,$6.53,2024-01-03,1L,Beverage,$11.99,V007,Oceanic Vendors
+I10026,SD_08,RedBull,RedBull 250ml,1L,30,$84.90,$2.83,2024-09-17,1L,Snack,$6.68,V003,Apex Distributors
+I10023,CHI_03,P&G,Tide 1kg,1L,4,$28.24,$7.06,2024-07-17,1L,Personal Care,$2.29,V007,Oceanic Vendors
+I10013,HOU_04,Nestle,Pure Life 1L,500ml,9,$10.89,$1.21,2024-07-22,500ml,Personal Care,$1.17,V005,Central Wholesale
+I10014,CHI_03,Nestle,Pure Life 1L,1L,5,$60.90,$12.18,2024-07-30,1L,Personal Care,$4.66,V006,NorthStar Imports
+I10022,HOU_04,P&G,Tide 1kg,500ml,7,$65.45,$9.35,2024-04-17,500ml,Personal Care,$7.35,V006,NorthStar Imports
+I10029,CHI_03,Monster,Monster 500ml,1L,23,$218.04,$9.48,2024-11-28,1L,Snack,$7.69,V006,NorthStar Imports
+I10022,LA_02,P&G,Tide 1kg,500ml,25,$197.75,$7.91,2024-06-29,500ml,Household,$15.95,V007,Oceanic Vendors
+I10021,PHX_05,P&G,Tide 1kg,250ml,29,$176.32,$6.08,2024-08-04,250ml,Beverage,$16.51,V002,Continental Foods Ltd.
+I10000,SA_07,Coca-Cola,Coke Classic 500ml,250ml,5,$61.00,$12.20,2024-01-28,250ml,Beverage,$6.87,V004,Prime Suppliers
+I10008,CHI_03,Pepsi,Pepsi 500ml,1L,10,$64.00,$6.40,2024-12-15,1L,Personal Care,$2.00,V003,Apex Distributors
+I10026,NYC_01,RedBull,RedBull 250ml,1L,23,$294.63,$12.81,2024-05-31,1L,Snack,$30.61,V001,Global Beverages Inc.
+I10011,SD_08,Pepsi,Diet Pepsi 500ml,1L,4,$9.96,$2.49,2024-11-11,1L,Snack,$1.12,V007,Oceanic Vendors
+I10007,PHX_05,Pepsi,Pepsi 500ml,500ml,23,$262.89,$11.43,2024-12-06,500ml,Beverage,$18.90,V007,Oceanic Vendors
+I10012,SA_07,Nestle,Pure Life 1L,250ml,26,$210.34,$8.09,2024-12-16,250ml,Personal Care,$12.60,V001,Global Beverages Inc.
+I10000,PHX_05,Coca-Cola,Coke Classic 500ml,250ml,7,$11.55,$1.65,2024-11-13,250ml,Household,$0.62,V004,Prime Suppliers
+I10029,PHI_06,Monster,Monster 500ml,1L,25,$265.50,$10.62,2024-10-28,1L,Snack,$5.43,V004,Prime Suppliers
+I10009,SD_08,Pepsi,Diet Pepsi 500ml,250ml,6,$29.94,$4.99,2024-12-15,250ml,Beverage,$1.79,V003,Apex Distributors
+I10005,LA_02,Coca-Cola,Coke Zero 500ml,1L,13,$96.72,$7.44,2024-01-21,1L,Household,$10.83,V005,Central Wholesale
+I10017,PHX_05,Unilever,Lifebuoy 250ml,1L,5,$25.75,$5.15,2024-03-23,1L,Personal Care,$1.41,V001,Global Beverages Inc.
+I10010,SD_08,Pepsi,Diet Pepsi 500ml,500ml,23,$226.32,$9.84,2024-03-20,500ml,Beverage,$14.76,V003,Apex Distributors
+I10029,PHI_06,Monster,Monster 500ml,1L,20,$73.80,$3.69,2024-01-27,1L,Personal Care,$4.82,V008,Summit Traders
+I10025,PHI_06,RedBull,RedBull 250ml,500ml,3,$8.04,$2.68,2024-12-28,500ml,Personal Care,$0.30,V004,Prime Suppliers
+I10005,LA_02,Coca-Cola,Coke Zero 500ml,1L,26,$181.22,$6.97,2024-09-15,1L,Snack,$11.22,V007,Oceanic Vendors
+I10017,SA_07,Unilever,Lifebuoy 250ml,1L,3,$35.91,$11.97,2024-06-27,1L,Snack,$2.02,V004,Prime Suppliers
+I10021,PHI_06,P&G,Tide 1kg,250ml,11,$87.56,$7.96,2024-07-03,250ml,Personal Care,$7.29,V004,Prime Suppliers
+I10024,SD_08,RedBull,RedBull 250ml,250ml,18,$20.70,$1.15,2024-11-28,250ml,Beverage,$1.79,V002,Continental Foods Ltd.
+I10021,PHI_06,P&G,Tide 1kg,250ml,15,$46.95,$3.13,2024-05-03,250ml,Snack,$5.45,V001,Global Beverages Inc.
+I10021,PHI_06,P&G,Tide 1kg,250ml,13,$36.01,$2.77,2024-02-28,250ml,Household,$2.21,V005,Central Wholesale
+I10017,PHX_05,Unilever,Lifebuoy 250ml,1L,1,$2.01,$2.01,2024-09-21,1L,Personal Care,$0.24,V008,Summit Traders
+I10015,NYC_01,Unilever,Lifebuoy 250ml,250ml,10,$70.20,$7.02,2024-11-29,250ml,Snack,$5.58,V006,NorthStar Imports
+I10016,LA_02,Unilever,Lifebuoy 250ml,500ml,4,$7.16,$1.79,2024-03-26,500ml,Beverage,$0.68,V002,Continental Foods Ltd.
+I10006,HOU_04,Pepsi,Pepsi 500ml,250ml,28,$98.28,$3.51,2024-12-16,250ml,Household,$10.79,V002,Continental Foods Ltd.
+I10006,SA_07,Pepsi,Pepsi 500ml,250ml,21,$72.45,$3.45,2024-02-06,250ml,Snack,$2.83,V001,Global Beverages Inc.
+I10014,PHI_06,Nestle,Pure Life 1L,1L,2,$2.86,$1.43,2024-02-14,1L,Beverage,$0.19,V001,Global Beverages Inc.
+I10005,PHX_05,Coca-Cola,Coke Zero 500ml,1L,18,$139.86,$7.77,2024-02-06,1L,Snack,$3.72,V005,Central Wholesale
+I10013,SA_07,Nestle,Pure Life 1L,500ml,15,$154.50,$10.30,2024-11-18,500ml,Household,$10.09,V007,Oceanic Vendors
+I10010,NYC_01,Pepsi,Diet Pepsi 500ml,500ml,13,$94.64,$7.28,2024-12-10,500ml,Beverage,$6.06,V001,Global Beverages Inc.
+I10020,LA_02,Kraft,Oreo Pack 200g,1L,25,$145.00,$5.80,2024-10-26,1L,Beverage,$11.01,V002,Continental Foods Ltd.
+I10011,LA_02,Pepsi,Diet Pepsi 500ml,1L,10,$28.50,$2.85,2024-12-17,1L,Personal Care,$1.09,V002,Continental Foods Ltd.
+I10009,SD_08,Pepsi,Diet Pepsi 500ml,250ml,13,$147.29,$11.33,2024-07-21,250ml,Beverage,$16.88,V008,Summit Traders
+I10005,HOU_04,Coca-Cola,Coke Zero 500ml,1L,5,$27.35,$5.47,2024-07-19,1L,Personal Care,$1.29,V003,Apex Distributors
+I10009,PHI_06,Pepsi,Diet Pepsi 500ml,250ml,1,$8.72,$8.72,2024-10-10,250ml,Snack,$0.53,V002,Continental Foods Ltd.
+I10001,NYC_01,Coca-Cola,Coke Classic 500ml,500ml,19,$24.51,$1.29,2024-11-01,500ml,Household,$0.87,V002,Continental Foods Ltd.
+I10009,HOU_04,Pepsi,Diet Pepsi 500ml,250ml,24,$229.92,$9.58,2024-06-25,250ml,Snack,$19.75,V007,Oceanic Vendors
+I10028,CHI_03,Monster,Monster 500ml,500ml,6,$7.92,$1.32,2024-04-04,500ml,Snack,$0.33,V005,Central Wholesale
+I10006,LA_02,Pepsi,Pepsi 500ml,250ml,6,$22.56,$3.76,2024-12-09,250ml,Beverage,$1.97,V008,Summit Traders
+I10020,LA_02,Kraft,Oreo Pack 200g,1L,10,$12.30,$1.23,2024-12-09,1L,Beverage,$0.37,V005,Central Wholesale
+I10003,HOU_04,Coca-Cola,Coke Zero 500ml,250ml,24,$254.16,$10.59,2024-10-24,250ml,Household,$9.62,V006,NorthStar Imports
+I10011,CHI_03,Pepsi,Diet Pepsi 500ml,1L,22,$194.04,$8.82,2024-12-01,1L,Snack,$8.50,V002,Continental Foods Ltd.
+I10009,LA_02,Pepsi,Diet Pepsi 500ml,250ml,29,$63.22,$2.18,2024-04-09,250ml,Personal Care,$2.80,V008,Summit Traders
+I10014,PHI_06,Nestle,Pure Life 1L,1L,20,$193.20,$9.66,2024-12-03,1L,Personal Care,$20.40,V003,Apex Distributors
+I10018,PHI_06,Kraft,Oreo Pack 200g,250ml,26,$284.70,$10.95,2024-06-10,250ml,Household,$17.00,V003,Apex Distributors
+I10000,PHI_06,Coca-Cola,Coke Classic 500ml,250ml,8,$72.08,$9.01,2024-04-23,250ml,Household,$2.92,V005,Central Wholesale
+I10026,PHI_06,RedBull,RedBull 250ml,1L,5,$22.55,$4.51,2024-12-13,1L,Personal Care,$2.47,V008,Summit Traders
+I10014,SD_08,Nestle,Pure Life 1L,1L,12,$13.80,$1.15,2024-06-05,1L,Household,$0.39,V002,Continental Foods Ltd.
+I10005,LA_02,Coca-Cola,Coke Zero 500ml,1L,27,$93.96,$3.48,2024-05-23,1L,Snack,$2.13,V004,Prime Suppliers
+I10008,LA_02,Pepsi,Pepsi 500ml,1L,24,$76.08,$3.17,2024-02-08,1L,Beverage,$5.96,V001,Global Beverages Inc.
+I10026,SA_07,RedBull,RedBull 250ml,1L,25,$151.25,$6.05,2024-10-29,1L,Snack,$16.53,V001,Global Beverages Inc.
+I10017,PHX_05,Unilever,Lifebuoy 250ml,1L,18,$194.40,$10.80,2024-10-03,1L,Household,$10.53,V003,Apex Distributors
+I10011,SA_07,Pepsi,Diet Pepsi 500ml,1L,8,$32.80,$4.10,2024-10-28,1L,Personal Care,$1.90,V003,Apex Distributors
+I10014,LA_02,Nestle,Pure Life 1L,1L,13,$104.91,$8.07,2024-07-05,1L,Beverage,$4.91,V004,Prime Suppliers
+I10027,CHI_03,Monster,Monster 500ml,250ml,25,$212.00,$8.48,2024-09-20,250ml,Snack,$12.92,V008,Summit Traders
+I10005,CHI_03,Coca-Cola,Coke Zero 500ml,1L,19,$144.59,$7.61,2024-10-16,1L,Snack,$9.20,V008,Summit Traders
+I10011,NYC_01,Pepsi,Diet Pepsi 500ml,1L,8,$36.16,$4.52,2024-09-06,1L,Snack,$4.15,V002,Continental Foods Ltd.
+I10008,PHI_06,Pepsi,Pepsi 500ml,1L,8,$81.20,$10.15,2024-01-22,1L,Snack,$2.76,V006,NorthStar Imports
+I10012,SD_08,Nestle,Pure Life 1L,250ml,30,$342.30,$11.41,2024-08-20,250ml,Beverage,$23.53,V001,Global Beverages Inc.
+I10020,PHI_06,Kraft,Oreo Pack 200g,1L,4,$46.88,$11.72,2024-12-26,1L,Personal Care,$4.69,V005,Central Wholesale
+I10018,CHI_03,Kraft,Oreo Pack 200g,250ml,13,$79.17,$6.09,2024-11-30,250ml,Household,$1.76,V006,NorthStar Imports
+I10018,LA_02,Kraft,Oreo Pack 200g,250ml,17,$71.57,$4.21,2024-05-08,250ml,Household,$5.31,V004,Prime Suppliers
+I10016,SA_07,Unilever,Lifebuoy 250ml,500ml,12,$103.08,$8.59,2024-06-25,500ml,Household,$4.72,V008,Summit Traders
+I10028,NYC_01,Monster,Monster 500ml,500ml,17,$45.22,$2.66,2024-03-12,500ml,Household,$4.68,V003,Apex Distributors
+I10007,LA_02,Pepsi,Pepsi 500ml,500ml,17,$217.60,$12.80,2024-11-25,500ml,Personal Care,$15.79,V004,Prime Suppliers
+I10004,CHI_03,Coca-Cola,Coke Zero 500ml,500ml,6,$18.30,$3.05,2024-07-04,500ml,Beverage,$0.86,V004,Prime Suppliers
+I10013,PHI_06,Nestle,Pure Life 1L,500ml,24,$29.04,$1.21,2024-02-28,500ml,Household,$3.24,V008,Summit Traders
+I10015,HOU_04,Unilever,Lifebuoy 250ml,250ml,19,$45.60,$2.40,2024-03-23,250ml,Household,$3.54,V001,Global Beverages Inc.
+I10007,NYC_01,Pepsi,Pepsi 500ml,500ml,5,$21.40,$4.28,2024-10-20,500ml,Snack,$1.61,V003,Apex Distributors
+I10020,NYC_01,Kraft,Oreo Pack 200g,1L,29,$255.49,$8.81,2024-10-20,1L,Snack,$26.31,V001,Global Beverages Inc.
+I10005,PHX_05,Coca-Cola,Coke Zero 500ml,1L,30,$104.10,$3.47,2024-04-02,1L,Household,$2.20,V001,Global Beverages Inc.
+I10028,PHX_05,Monster,Monster 500ml,500ml,3,$7.89,$2.63,2024-04-20,500ml,Household,$0.87,V008,Summit Traders
+I10027,SD_08,Monster,Monster 500ml,250ml,6,$68.88,$11.48,2024-04-22,250ml,Household,$5.49,V003,Apex Distributors
+I10025,CHI_03,RedBull,RedBull 250ml,500ml,20,$164.00,$8.20,2024-12-03,500ml,Personal Care,$14.19,V003,Apex Distributors
+I10023,PHI_06,P&G,Tide 1kg,1L,30,$92.70,$3.09,2024-08-20,1L,Beverage,$10.33,V004,Prime Suppliers
+I10012,SA_07,Nestle,Pure Life 1L,250ml,5,$30.10,$6.02,2024-02-25,250ml,Beverage,$1.76,V004,Prime Suppliers
+I10016,SA_07,Unilever,Lifebuoy 250ml,500ml,27,$194.94,$7.22,2024-03-17,500ml,Beverage,$4.81,V003,Apex Distributors
+I10015,NYC_01,Unilever,Lifebuoy 250ml,250ml,29,$86.71,$2.99,2024-09-29,250ml,Beverage,$8.13,V002,Continental Foods Ltd.
+I10015,CHI_03,Unilever,Lifebuoy 250ml,250ml,29,$57.42,$1.98,2024-11-04,250ml,Beverage,$4.61,V007,Oceanic Vendors
+I10016,SA_07,Unilever,Lifebuoy 250ml,500ml,12,$47.16,$3.93,2024-01-23,500ml,Household,$2.78,V004,Prime Suppliers
+I10025,SD_08,RedBull,RedBull 250ml,500ml,26,$115.70,$4.45,2024-07-14,500ml,Personal Care,$6.43,V002,Continental Foods Ltd.
+I10013,CHI_03,Nestle,Pure Life 1L,500ml,9,$86.58,$9.62,2024-09-01,500ml,Snack,$4.30,V002,Continental Foods Ltd.
+I10009,SA_07,Pepsi,Diet Pepsi 500ml,250ml,9,$70.11,$7.79,2024-04-06,250ml,Beverage,$4.74,V001,Global Beverages Inc.
+I10018,LA_02,Kraft,Oreo Pack 200g,250ml,17,$152.15,$8.95,2024-01-04,250ml,Household,$17.30,V004,Prime Suppliers
+I10022,PHI_06,P&G,Tide 1kg,500ml,14,$136.92,$9.78,2024-07-04,500ml,Beverage,$5.68,V003,Apex Distributors
+I10013,PHX_05,Nestle,Pure Life 1L,500ml,9,$12.24,$1.36,2024-10-01,500ml,Household,$0.57,V006,NorthStar Imports
+I10019,PHX_05,Kraft,Oreo Pack 200g,500ml,22,$178.86,$8.13,2024-07-22,500ml,Snack,$4.50,V007,Oceanic Vendors
+I10017,SD_08,Unilever,Lifebuoy 250ml,1L,6,$41.70,$6.95,2024-07-08,1L,Household,$3.32,V005,Central Wholesale
+I10009,PHI_06,Pepsi,Diet Pepsi 500ml,250ml,25,$125.00,$5.00,2024-12-27,250ml,Household,$12.14,V003,Apex Distributors
+I10027,LA_02,Monster,Monster 500ml,250ml,24,$54.48,$2.27,2024-04-27,250ml,Household,$1.50,V003,Apex Distributors
+I10003,HOU_04,Coca-Cola,Coke Zero 500ml,250ml,17,$165.41,$9.73,2024-07-24,250ml,Personal Care,$11.50,V001,Global Beverages Inc.
+I10005,SA_07,Coca-Cola,Coke Zero 500ml,1L,21,$194.25,$9.25,2024-01-03,1L,Beverage,$12.33,V003,Apex Distributors
+I10015,SA_07,Unilever,Lifebuoy 250ml,250ml,3,$11.85,$3.95,2024-02-02,250ml,Personal Care,$1.21,V004,Prime Suppliers
+I10011,LA_02,Pepsi,Diet Pepsi 500ml,1L,20,$211.60,$10.58,2024-01-20,1L,Household,$18.93,V007,Oceanic Vendors
+I10019,PHX_05,Kraft,Oreo Pack 200g,500ml,23,$97.98,$4.26,2024-11-01,500ml,Beverage,$7.74,V003,Apex Distributors
+I10020,SD_08,Kraft,Oreo Pack 200g,1L,15,$79.80,$5.32,2024-01-06,1L,Snack,$2.33,V005,Central Wholesale
+I10006,NYC_01,Pepsi,Pepsi 500ml,250ml,26,$312.00,$12.00,2024-11-02,250ml,Snack,$10.51,V003,Apex Distributors
+I10021,NYC_01,P&G,Tide 1kg,250ml,12,$148.68,$12.39,2024-05-02,250ml,Beverage,$9.60,V003,Apex Distributors
+I10002,PHX_05,Coca-Cola,Coke Classic 500ml,1L,25,$80.25,$3.21,2024-07-23,1L,Personal Care,$5.95,V007,Oceanic Vendors
+I10012,HOU_04,Nestle,Pure Life 1L,250ml,17,$194.99,$11.47,2024-01-08,250ml,Beverage,$18.18,V002,Continental Foods Ltd.
+I10017,PHX_05,Unilever,Lifebuoy 250ml,1L,24,$256.08,$10.67,2024-10-13,1L,Personal Care,$21.99,V006,NorthStar Imports
+I10026,PHX_05,RedBull,RedBull 250ml,1L,8,$74.40,$9.30,2024-11-06,1L,Snack,$7.81,V008,Summit Traders
+I10029,SA_07,Monster,Monster 500ml,1L,19,$75.81,$3.99,2024-01-03,1L,Personal Care,$5.23,V003,Apex Distributors
+I10013,LA_02,Nestle,Pure Life 1L,500ml,18,$65.52,$3.64,2024-02-07,500ml,Personal Care,$7.78,V006,NorthStar Imports
+I10003,PHX_05,Coca-Cola,Coke Zero 500ml,250ml,29,$357.28,$12.32,2024-10-02,250ml,Personal Care,$8.55,V008,Summit Traders
+I10012,SD_08,Nestle,Pure Life 1L,250ml,25,$236.50,$9.46,2024-05-04,250ml,Personal Care,$26.61,V008,Summit Traders
+I10021,SD_08,P&G,Tide 1kg,250ml,29,$91.64,$3.16,2024-10-27,250ml,Beverage,$7.04,V008,Summit Traders
+I10003,PHX_05,Coca-Cola,Coke Zero 500ml,250ml,3,$35.94,$11.98,2024-07-14,250ml,Snack,$0.84,V004,Prime Suppliers
+I10025,PHI_06,RedBull,RedBull 250ml,500ml,14,$131.04,$9.36,2024-06-29,500ml,Beverage,$6.52,V005,Central Wholesale
+I10007,PHX_05,Pepsi,Pepsi 500ml,500ml,3,$36.24,$12.08,2024-07-23,500ml,Personal Care,$4.24,V002,Continental Foods Ltd.
+I10017,CHI_03,Unilever,Lifebuoy 250ml,1L,16,$197.12,$12.32,2024-06-09,1L,Personal Care,$13.29,V004,Prime Suppliers
+I10028,PHX_05,Monster,Monster 500ml,500ml,6,$67.98,$11.33,2024-12-15,500ml,Snack,$7.10,V008,Summit Traders
+I10023,HOU_04,P&G,Tide 1kg,1L,8,$38.56,$4.82,2024-05-03,1L,Personal Care,$3.97,V004,Prime Suppliers
+I10007,HOU_04,Pepsi,Pepsi 500ml,500ml,27,$38.61,$1.43,2024-05-07,500ml,Personal Care,$3.07,V003,Apex Distributors
+I10024,LA_02,RedBull,RedBull 250ml,250ml,4,$15.00,$3.75,2024-02-10,250ml,Household,$0.48,V001,Global Beverages Inc.
+I10024,NYC_01,RedBull,RedBull 250ml,250ml,28,$53.48,$1.91,2024-09-03,250ml,Personal Care,$4.79,V006,NorthStar Imports
+I10015,PHX_05,Unilever,Lifebuoy 250ml,250ml,16,$81.12,$5.07,2024-04-03,250ml,Personal Care,$7.50,V007,Oceanic Vendors
+I10007,CHI_03,Pepsi,Pepsi 500ml,500ml,2,$3.54,$1.77,2024-09-26,500ml,Household,$0.18,V008,Summit Traders
+I10017,NYC_01,Unilever,Lifebuoy 250ml,1L,17,$126.82,$7.46,2024-06-26,1L,Household,$12.56,V003,Apex Distributors
+I10014,LA_02,Nestle,Pure Life 1L,1L,23,$110.86,$4.82,2024-09-22,1L,Household,$9.16,V006,NorthStar Imports
+I10022,NYC_01,P&G,Tide 1kg,500ml,1,$11.62,$11.62,2024-12-11,500ml,Snack,$0.95,V007,Oceanic Vendors
+I10018,LA_02,Kraft,Oreo Pack 200g,250ml,11,$41.69,$3.79,2024-07-04,250ml,Personal Care,$0.94,V003,Apex Distributors
+I10017,PHX_05,Unilever,Lifebuoy 250ml,1L,8,$91.44,$11.43,2024-05-17,1L,Household,$2.02,V006,NorthStar Imports
+I10011,CHI_03,Pepsi,Diet Pepsi 500ml,1L,16,$183.84,$11.49,2024-08-05,1L,Snack,$13.40,V007,Oceanic Vendors
+I10022,PHI_06,P&G,Tide 1kg,500ml,12,$147.12,$12.26,2024-07-24,500ml,Personal Care,$14.69,V008,Summit Traders
+I10005,CHI_03,Coca-Cola,Coke Zero 500ml,1L,19,$246.43,$12.97,2024-12-17,1L,Snack,$13.57,V002,Continental Foods Ltd.
+I10023,PHX_05,P&G,Tide 1kg,1L,26,$265.20,$10.20,2024-04-30,1L,Household,$15.96,V007,Oceanic Vendors
+I10006,CHI_03,Pepsi,Pepsi 500ml,250ml,26,$175.50,$6.75,2024-03-17,250ml,Household,$14.52,V001,Global Beverages Inc.
+I10005,SA_07,Coca-Cola,Coke Zero 500ml,1L,16,$183.52,$11.47,2024-03-09,1L,Personal Care,$21.73,V008,Summit Traders
+I10009,PHX_05,Pepsi,Diet Pepsi 500ml,250ml,18,$183.78,$10.21,2024-10-17,250ml,Beverage,$11.35,V007,Oceanic Vendors
+I10003,CHI_03,Coca-Cola,Coke Zero 500ml,250ml,2,$12.10,$6.05,2024-04-20,250ml,Personal Care,$1.13,V008,Summit Traders
+I10026,LA_02,RedBull,RedBull 250ml,1L,15,$57.90,$3.86,2024-06-20,1L,Personal Care,$1.80,V006,NorthStar Imports
+I10011,PHX_05,Pepsi,Diet Pepsi 500ml,1L,12,$63.00,$5.25,2024-01-11,1L,Household,$3.07,V002,Continental Foods Ltd.
+I10011,HOU_04,Pepsi,Diet Pepsi 500ml,1L,19,$86.45,$4.55,2024-10-21,1L,Snack,$3.75,V005,Central Wholesale
+I10011,PHI_06,Pepsi,Diet Pepsi 500ml,1L,22,$33.00,$1.50,2024-09-18,1L,Household,$0.72,V008,Summit Traders
+I10028,LA_02,Monster,Monster 500ml,500ml,13,$166.92,$12.84,2024-11-10,500ml,Personal Care,$10.48,V008,Summit Traders
+I10020,CHI_03,Kraft,Oreo Pack 200g,1L,28,$156.80,$5.60,2024-03-26,1L,Personal Care,$13.79,V007,Oceanic Vendors
+I10020,SA_07,Kraft,Oreo Pack 200g,1L,28,$101.08,$3.61,2024-02-06,1L,Beverage,$11.62,V003,Apex Distributors
+I10010,HOU_04,Pepsi,Diet Pepsi 500ml,500ml,11,$114.73,$10.43,2024-06-11,500ml,Personal Care,$3.32,V005,Central Wholesale
+I10019,SA_07,Kraft,Oreo Pack 200g,500ml,9,$54.00,$6.00,2024-08-15,500ml,Personal Care,$5.83,V008,Summit Traders
+I10013,CHI_03,Nestle,Pure Life 1L,500ml,6,$73.98,$12.33,2024-01-12,500ml,Snack,$4.94,V004,Prime Suppliers
+I10021,PHX_05,P&G,Tide 1kg,250ml,24,$200.40,$8.35,2024-12-24,250ml,Beverage,$7.36,V004,Prime Suppliers
+I10005,SA_07,Coca-Cola,Coke Zero 500ml,1L,4,$51.52,$12.88,2024-02-18,1L,Beverage,$2.22,V008,Summit Traders
+I10017,NYC_01,Unilever,Lifebuoy 250ml,1L,1,$12.30,$12.30,2024-07-22,1L,Beverage,$1.05,V002,Continental Foods Ltd.
+I10008,CHI_03,Pepsi,Pepsi 500ml,1L,3,$24.84,$8.28,2024-12-01,1L,Household,$1.77,V005,Central Wholesale
+I10007,HOU_04,Pepsi,Pepsi 500ml,500ml,24,$90.24,$3.76,2024-05-25,500ml,Household,$3.40,V003,Apex Distributors
+I10004,CHI_03,Coca-Cola,Coke Zero 500ml,500ml,1,$3.64,$3.64,2024-01-18,500ml,Personal Care,$0.14,V006,NorthStar Imports
+I10027,SD_08,Monster,Monster 500ml,250ml,15,$155.25,$10.35,2024-10-03,250ml,Personal Care,$8.54,V008,Summit Traders
+I10004,CHI_03,Coca-Cola,Coke Zero 500ml,500ml,19,$31.92,$1.68,2024-11-01,500ml,Household,$3.73,V007,Oceanic Vendors
+I10016,PHX_05,Unilever,Lifebuoy 250ml,500ml,30,$348.00,$11.60,2024-06-26,500ml,Household,$39.25,V004,Prime Suppliers
+I10025,LA_02,RedBull,RedBull 250ml,500ml,15,$193.95,$12.93,2024-06-06,500ml,Personal Care,$7.25,V007,Oceanic Vendors
+I10008,CHI_03,Pepsi,Pepsi 500ml,1L,10,$57.40,$5.74,2024-01-06,1L,Beverage,$5.50,V003,Apex Distributors
+I10011,PHX_05,Pepsi,Diet Pepsi 500ml,1L,16,$149.44,$9.34,2024-09-30,1L,Beverage,$5.29,V008,Summit Traders
+I10024,SD_08,RedBull,RedBull 250ml,250ml,10,$107.80,$10.78,2024-01-05,250ml,Household,$4.58,V005,Central Wholesale
+I10019,HOU_04,Kraft,Oreo Pack 200g,500ml,26,$95.68,$3.68,2024-01-04,500ml,Personal Care,$7.05,V004,Prime Suppliers
+I10013,SA_07,Nestle,Pure Life 1L,500ml,13,$105.43,$8.11,2024-05-07,500ml,Snack,$8.22,V007,Oceanic Vendors
+I10026,SA_07,RedBull,RedBull 250ml,1L,8,$16.72,$2.09,2024-05-14,1L,Beverage,$1.80,V007,Oceanic Vendors
+I10020,HOU_04,Kraft,Oreo Pack 200g,1L,17,$71.06,$4.18,2024-11-09,1L,Personal Care,$2.34,V005,Central Wholesale
+I10020,PHX_05,Kraft,Oreo Pack 200g,1L,14,$163.10,$11.65,2024-04-06,1L,Beverage,$18.85,V003,Apex Distributors
+I10004,PHX_05,Coca-Cola,Coke Zero 500ml,500ml,4,$45.36,$11.34,2024-11-22,500ml,Household,$4.58,V008,Summit Traders
+I10008,SD_08,Pepsi,Pepsi 500ml,1L,7,$61.95,$8.85,2024-06-13,1L,Beverage,$4.65,V003,Apex Distributors
+I10001,NYC_01,Coca-Cola,Coke Classic 500ml,500ml,6,$12.18,$2.03,2024-02-22,500ml,Personal Care,$0.74,V005,Central Wholesale
+I10004,SD_08,Coca-Cola,Coke Zero 500ml,500ml,24,$131.04,$5.46,2024-01-05,500ml,Snack,$6.02,V002,Continental Foods Ltd.
+I10004,NYC_01,Coca-Cola,Coke Zero 500ml,500ml,16,$154.72,$9.67,2024-04-21,500ml,Personal Care,$10.77,V007,Oceanic Vendors
+I10009,SD_08,Pepsi,Diet Pepsi 500ml,250ml,12,$23.52,$1.96,2024-08-25,250ml,Beverage,$0.99,V006,NorthStar Imports
+I10002,CHI_03,Coca-Cola,Coke Classic 500ml,1L,2,$18.38,$9.19,2024-05-16,1L,Household,$0.51,V002,Continental Foods Ltd.
+I10017,SD_08,Unilever,Lifebuoy 250ml,1L,6,$67.20,$11.20,2024-04-08,1L,Personal Care,$4.67,V007,Oceanic Vendors
+I10026,NYC_01,RedBull,RedBull 250ml,1L,4,$27.04,$6.76,2024-12-31,1L,Snack,$2.14,V007,Oceanic Vendors
+I10024,SD_08,RedBull,RedBull 250ml,250ml,8,$87.12,$10.89,2024-01-18,250ml,Snack,$4.77,V008,Summit Traders
+I10023,LA_02,P&G,Tide 1kg,1L,17,$155.21,$9.13,2024-12-06,1L,Snack,$11.88,V008,Summit Traders
+I10012,PHX_05,Nestle,Pure Life 1L,250ml,30,$125.70,$4.19,2024-06-14,250ml,Snack,$13.56,V001,Global Beverages Inc.
+I10023,LA_02,P&G,Tide 1kg,1L,9,$95.04,$10.56,2024-09-03,1L,Personal Care,$8.16,V004,Prime Suppliers
+I10011,NYC_01,Pepsi,Diet Pepsi 500ml,1L,28,$313.60,$11.20,2024-12-07,1L,Snack,$33.47,V002,Continental Foods Ltd.
+I10007,SA_07,Pepsi,Pepsi 500ml,500ml,11,$104.39,$9.49,2024-01-08,500ml,Snack,$10.83,V005,Central Wholesale
+I10018,LA_02,Kraft,Oreo Pack 200g,250ml,13,$121.68,$9.36,2024-05-04,250ml,Beverage,$10.71,V001,Global Beverages Inc.
+I10018,SD_08,Kraft,Oreo Pack 200g,250ml,23,$193.43,$8.41,2024-11-01,250ml,Snack,$18.43,V006,NorthStar Imports
+I10024,LA_02,RedBull,RedBull 250ml,250ml,8,$23.12,$2.89,2024-03-21,250ml,Household,$2.50,V002,Continental Foods Ltd.
+I10021,PHI_06,P&G,Tide 1kg,250ml,30,$343.50,$11.45,2024-11-16,250ml,Beverage,$7.87,V001,Global Beverages Inc.
+I10011,CHI_03,Pepsi,Diet Pepsi 500ml,1L,23,$250.70,$10.90,2024-10-01,1L,Beverage,$8.24,V003,Apex Distributors
+I10015,HOU_04,Unilever,Lifebuoy 250ml,250ml,11,$55.11,$5.01,2024-10-12,250ml,Personal Care,$5.20,V008,Summit Traders
+I10023,HOU_04,P&G,Tide 1kg,1L,1,$2.92,$2.92,2024-12-18,1L,Household,$0.30,V006,NorthStar Imports
+I10023,CHI_03,P&G,Tide 1kg,1L,9,$98.82,$10.98,2024-01-21,1L,Household,$6.99,V008,Summit Traders
+I10017,PHX_05,Unilever,Lifebuoy 250ml,1L,18,$19.26,$1.07,2024-12-22,1L,Household,$0.94,V004,Prime Suppliers
+I10018,CHI_03,Kraft,Oreo Pack 200g,250ml,18,$151.02,$8.39,2024-06-27,250ml,Personal Care,$17.84,V008,Summit Traders
+I10008,CHI_03,Pepsi,Pepsi 500ml,1L,3,$25.71,$8.57,2024-09-28,1L,Snack,$1.18,V008,Summit Traders
+I10009,PHX_05,Pepsi,Diet Pepsi 500ml,250ml,18,$154.80,$8.60,2024-07-06,250ml,Household,$11.45,V001,Global Beverages Inc.
+I10024,SA_07,RedBull,RedBull 250ml,250ml,24,$248.40,$10.35,2024-04-04,250ml,Beverage,$7.63,V006,NorthStar Imports
+I10024,HOU_04,RedBull,RedBull 250ml,250ml,11,$111.32,$10.12,2024-02-02,250ml,Household,$8.25,V004,Prime Suppliers
+I10016,SD_08,Unilever,Lifebuoy 250ml,500ml,25,$313.75,$12.55,2024-10-09,500ml,Snack,$17.00,V005,Central Wholesale
+I10010,SA_07,Pepsi,Diet Pepsi 500ml,500ml,21,$180.18,$8.58,2024-06-13,500ml,Beverage,$20.40,V002,Continental Foods Ltd.
+I10016,LA_02,Unilever,Lifebuoy 250ml,500ml,2,$4.44,$2.22,2024-03-07,500ml,Snack,$0.50,V001,Global Beverages Inc.
+I10006,LA_02,Pepsi,Pepsi 500ml,250ml,16,$147.84,$9.24,2024-04-08,250ml,Beverage,$3.96,V001,Global Beverages Inc.
+I10018,SA_07,Kraft,Oreo Pack 200g,250ml,22,$101.20,$4.60,2024-09-07,250ml,Personal Care,$9.19,V001,Global Beverages Inc.
+I10011,HOU_04,Pepsi,Diet Pepsi 500ml,1L,20,$36.00,$1.80,2024-02-06,1L,Beverage,$2.82,V004,Prime Suppliers
+I10020,SD_08,Kraft,Oreo Pack 200g,1L,30,$154.20,$5.14,2024-02-10,1L,Household,$12.66,V001,Global Beverages Inc.
+I10011,SA_07,Pepsi,Diet Pepsi 500ml,1L,27,$41.58,$1.54,2024-07-07,1L,Beverage,$4.46,V005,Central Wholesale
+I10016,NYC_01,Unilever,Lifebuoy 250ml,500ml,24,$304.08,$12.67,2024-02-06,500ml,Personal Care,$35.54,V002,Continental Foods Ltd.
+I10006,LA_02,Pepsi,Pepsi 500ml,250ml,4,$39.96,$9.99,2024-04-28,250ml,Household,$1.32,V004,Prime Suppliers
+I10006,HOU_04,Pepsi,Pepsi 500ml,250ml,19,$191.71,$10.09,2024-11-16,250ml,Snack,$4.31,V007,Oceanic Vendors
+I10023,LA_02,P&G,Tide 1kg,1L,25,$31.50,$1.26,2024-11-22,1L,Personal Care,$1.65,V008,Summit Traders
+I10022,SA_07,P&G,Tide 1kg,500ml,29,$198.65,$6.85,2024-02-23,500ml,Snack,$19.28,V003,Apex Distributors
+I10017,SA_07,Unilever,Lifebuoy 250ml,1L,17,$156.23,$9.19,2024-06-21,1L,Snack,$10.09,V008,Summit Traders
+I10029,PHI_06,Monster,Monster 500ml,1L,29,$123.83,$4.27,2024-06-10,1L,Personal Care,$14.82,V006,NorthStar Imports
+I10013,SA_07,Nestle,Pure Life 1L,500ml,27,$164.70,$6.10,2024-06-14,500ml,Snack,$10.73,V004,Prime Suppliers
+I10012,PHX_05,Nestle,Pure Life 1L,250ml,12,$35.40,$2.95,2024-08-19,250ml,Household,$3.52,V007,Oceanic Vendors
+I10000,NYC_01,Coca-Cola,Coke Classic 500ml,250ml,10,$93.10,$9.31,2024-11-01,250ml,Beverage,$3.92,V003,Apex Distributors
+I10028,PHX_05,Monster,Monster 500ml,500ml,1,$1.98,$1.98,2024-06-02,500ml,Snack,$0.17,V004,Prime Suppliers
+I10027,PHI_06,Monster,Monster 500ml,250ml,1,$8.84,$8.84,2024-12-19,250ml,Personal Care,$0.42,V003,Apex Distributors
+I10003,NYC_01,Coca-Cola,Coke Zero 500ml,250ml,15,$186.00,$12.40,2024-07-01,250ml,Snack,$6.53,V003,Apex Distributors
+I10008,PHI_06,Pepsi,Pepsi 500ml,1L,29,$179.22,$6.18,2024-10-25,1L,Snack,$20.50,V004,Prime Suppliers
+I10008,PHX_05,Pepsi,Pepsi 500ml,1L,3,$18.09,$6.03,2024-10-19,1L,Household,$1.52,V004,Prime Suppliers
+I10023,LA_02,P&G,Tide 1kg,1L,24,$138.24,$5.76,2024-06-15,1L,Household,$6.56,V003,Apex Distributors
+I10015,LA_02,Unilever,Lifebuoy 250ml,250ml,20,$256.00,$12.80,2024-11-24,250ml,Personal Care,$15.60,V001,Global Beverages Inc.
+I10023,SA_07,P&G,Tide 1kg,1L,3,$35.16,$11.72,2024-01-29,1L,Personal Care,$1.51,V006,NorthStar Imports
+I10028,SA_07,Monster,Monster 500ml,500ml,14,$49.70,$3.55,2024-03-02,500ml,Snack,$1.15,V001,Global Beverages Inc.
+I10020,SA_07,Kraft,Oreo Pack 200g,1L,2,$17.62,$8.81,2024-06-05,1L,Beverage,$1.00,V006,NorthStar Imports
+I10017,CHI_03,Unilever,Lifebuoy 250ml,1L,11,$124.96,$11.36,2024-09-14,1L,Snack,$8.41,V003,Apex Distributors
+I10001,SA_07,Coca-Cola,Coke Classic 500ml,500ml,15,$189.15,$12.61,2024-10-31,500ml,Beverage,$7.29,V004,Prime Suppliers
+I10013,PHX_05,Nestle,Pure Life 1L,500ml,26,$296.66,$11.41,2024-07-20,500ml,Snack,$28.97,V003,Apex Distributors
+I10010,LA_02,Pepsi,Diet Pepsi 500ml,500ml,16,$163.84,$10.24,2024-10-19,500ml,Beverage,$17.12,V007,Oceanic Vendors
+I10008,LA_02,Pepsi,Pepsi 500ml,1L,13,$131.56,$10.12,2024-09-13,1L,Household,$10.87,V003,Apex Distributors
+I10024,CHI_03,RedBull,RedBull 250ml,250ml,16,$40.96,$2.56,2024-10-13,250ml,Snack,$0.95,V008,Summit Traders
+I10012,HOU_04,Nestle,Pure Life 1L,250ml,18,$216.72,$12.04,2024-11-11,250ml,Snack,$17.70,V004,Prime Suppliers
+I10002,PHX_05,Coca-Cola,Coke Classic 500ml,1L,25,$263.75,$10.55,2024-08-08,1L,Personal Care,$17.98,V002,Continental Foods Ltd.
+I10003,SA_07,Coca-Cola,Coke Zero 500ml,250ml,14,$33.60,$2.40,2024-07-06,250ml,Personal Care,$1.09,V004,Prime Suppliers
+I10010,PHI_06,Pepsi,Diet Pepsi 500ml,500ml,20,$184.40,$9.22,2024-12-01,500ml,Beverage,$11.62,V005,Central Wholesale
+I10005,PHI_06,Coca-Cola,Coke Zero 500ml,1L,20,$68.00,$3.40,2024-08-14,1L,Snack,$4.70,V008,Summit Traders
+I10001,HOU_04,Coca-Cola,Coke Classic 500ml,500ml,7,$12.32,$1.76,2024-12-16,500ml,Personal Care,$0.96,V003,Apex Distributors
+I10024,LA_02,RedBull,RedBull 250ml,250ml,4,$16.88,$4.22,2024-01-28,250ml,Snack,$1.68,V003,Apex Distributors
+I10027,PHX_05,Monster,Monster 500ml,250ml,1,$4.71,$4.71,2024-06-24,250ml,Beverage,$0.31,V005,Central Wholesale
+I10014,SD_08,Nestle,Pure Life 1L,1L,1,$1.13,$1.13,2024-06-18,1L,Snack,$0.03,V004,Prime Suppliers
+I10006,PHX_05,Pepsi,Pepsi 500ml,250ml,18,$102.60,$5.70,2024-09-04,250ml,Snack,$6.98,V001,Global Beverages Inc.
+I10012,NYC_01,Nestle,Pure Life 1L,250ml,9,$73.71,$8.19,2024-03-28,250ml,Beverage,$3.62,V005,Central Wholesale
+I10006,PHX_05,Pepsi,Pepsi 500ml,250ml,2,$18.66,$9.33,2024-08-26,250ml,Beverage,$1.98,V002,Continental Foods Ltd.
+I10012,PHX_05,Nestle,Pure Life 1L,250ml,22,$227.70,$10.35,2024-12-03,250ml,Personal Care,$5.46,V002,Continental Foods Ltd.
+I10000,PHX_05,Coca-Cola,Coke Classic 500ml,250ml,28,$189.28,$6.76,2024-11-28,250ml,Household,$5.77,V004,Prime Suppliers
+I10012,LA_02,Nestle,Pure Life 1L,250ml,29,$112.81,$3.89,2024-06-10,250ml,Household,$13.39,V002,Continental Foods Ltd.
+I10005,HOU_04,Coca-Cola,Coke Zero 500ml,1L,17,$45.90,$2.70,2024-08-22,1L,Beverage,$3.21,V001,Global Beverages Inc.
+I10007,PHX_05,Pepsi,Pepsi 500ml,500ml,11,$92.51,$8.41,2024-09-07,500ml,Household,$8.35,V003,Apex Distributors
+I10000,PHI_06,Coca-Cola,Coke Classic 500ml,250ml,22,$169.62,$7.71,2024-06-29,250ml,Personal Care,$3.56,V005,Central Wholesale
+I10007,PHX_05,Pepsi,Pepsi 500ml,500ml,26,$127.66,$4.91,2024-02-01,500ml,Personal Care,$9.16,V007,Oceanic Vendors
+I10028,NYC_01,Monster,Monster 500ml,500ml,18,$36.72,$2.04,2024-05-23,500ml,Snack,$2.02,V003,Apex Distributors
+I10010,SA_07,Pepsi,Diet Pepsi 500ml,500ml,22,$30.58,$1.39,2024-03-11,500ml,Beverage,$0.85,V007,Oceanic Vendors
+I10016,HOU_04,Unilever,Lifebuoy 250ml,500ml,14,$80.50,$5.75,2024-05-03,500ml,Snack,$2.68,V007,Oceanic Vendors
+I10009,PHI_06,Pepsi,Diet Pepsi 500ml,250ml,15,$117.00,$7.80,2024-10-04,250ml,Snack,$10.41,V004,Prime Suppliers
+I10020,CHI_03,Kraft,Oreo Pack 200g,1L,19,$201.40,$10.60,2024-10-04,1L,Snack,$8.06,V003,Apex Distributors
+I10009,CHI_03,Pepsi,Diet Pepsi 500ml,250ml,14,$42.00,$3.00,2024-03-15,250ml,Snack,$1.28,V006,NorthStar Imports
+I10002,LA_02,Coca-Cola,Coke Classic 500ml,1L,6,$51.78,$8.63,2024-06-11,1L,Snack,$4.69,V001,Global Beverages Inc.
+I10024,PHI_06,RedBull,RedBull 250ml,250ml,29,$39.73,$1.37,2024-07-30,250ml,Household,$4.51,V005,Central Wholesale
+I10014,PHX_05,Nestle,Pure Life 1L,1L,5,$8.05,$1.61,2024-04-06,1L,Beverage,$0.60,V003,Apex Distributors
+I10005,NYC_01,Coca-Cola,Coke Zero 500ml,1L,25,$237.50,$9.50,2024-11-09,1L,Personal Care,$25.44,V004,Prime Suppliers
+I10019,HOU_04,Kraft,Oreo Pack 200g,500ml,8,$76.48,$9.56,2024-12-17,500ml,Beverage,$7.66,V006,NorthStar Imports
+I10002,SD_08,Coca-Cola,Coke Classic 500ml,1L,5,$25.30,$5.06,2024-09-14,1L,Household,$2.57,V006,NorthStar Imports
+I10005,SA_07,Coca-Cola,Coke Zero 500ml,1L,16,$31.20,$1.95,2024-08-30,1L,Snack,$3.42,V003,Apex Distributors
+I10006,HOU_04,Pepsi,Pepsi 500ml,250ml,2,$15.12,$7.56,2024-07-28,250ml,Beverage,$1.54,V005,Central Wholesale
+I10013,HOU_04,Nestle,Pure Life 1L,500ml,24,$154.08,$6.42,2024-12-09,500ml,Snack,$13.00,V004,Prime Suppliers
+I10002,CHI_03,Coca-Cola,Coke Classic 500ml,1L,30,$219.30,$7.31,2024-08-12,1L,Household,$20.43,V006,NorthStar Imports
+I10027,SD_08,Monster,Monster 500ml,250ml,29,$57.13,$1.97,2024-05-06,250ml,Household,$1.49,V007,Oceanic Vendors
+I10024,NYC_01,RedBull,RedBull 250ml,250ml,20,$79.20,$3.96,2024-07-13,250ml,Personal Care,$2.85,V007,Oceanic Vendors
+I10019,NYC_01,Kraft,Oreo Pack 200g,500ml,17,$194.65,$11.45,2024-02-25,500ml,Household,$8.16,V008,Summit Traders
+I10026,NYC_01,RedBull,RedBull 250ml,1L,29,$368.30,$12.70,2024-05-05,1L,Household,$19.77,V001,Global Beverages Inc.
+I10017,SA_07,Unilever,Lifebuoy 250ml,1L,17,$54.06,$3.18,2024-11-18,1L,Beverage,$5.35,V004,Prime Suppliers
+I10009,SD_08,Pepsi,Diet Pepsi 500ml,250ml,13,$115.57,$8.89,2024-06-04,250ml,Personal Care,$8.07,V008,Summit Traders
+I10005,SA_07,Coca-Cola,Coke Zero 500ml,1L,10,$76.50,$7.65,2024-11-09,1L,Beverage,$7.03,V003,Apex Distributors
+I10014,SD_08,Nestle,Pure Life 1L,1L,3,$11.19,$3.73,2024-09-13,1L,Beverage,$1.34,V003,Apex Distributors
+I10024,CHI_03,RedBull,RedBull 250ml,250ml,13,$164.97,$12.69,2024-07-30,250ml,Personal Care,$14.03,V008,Summit Traders
+I10000,CHI_03,Coca-Cola,Coke Classic 500ml,250ml,15,$50.70,$3.38,2024-10-29,250ml,Snack,$4.46,V008,Summit Traders
+I10002,PHX_05,Coca-Cola,Coke Classic 500ml,1L,11,$20.46,$1.86,2024-12-20,1L,Snack,$0.47,V002,Continental Foods Ltd.
+I10002,LA_02,Coca-Cola,Coke Classic 500ml,1L,23,$93.84,$4.08,2024-08-18,1L,Personal Care,$6.22,V002,Continental Foods Ltd.
+I10016,SA_07,Unilever,Lifebuoy 250ml,500ml,24,$273.84,$11.41,2024-09-18,500ml,Snack,$25.39,V007,Oceanic Vendors
+I10017,SA_07,Unilever,Lifebuoy 250ml,1L,2,$19.80,$9.90,2024-03-28,1L,Personal Care,$1.24,V003,Apex Distributors
+I10005,CHI_03,Coca-Cola,Coke Zero 500ml,1L,6,$30.84,$5.14,2024-12-30,1L,Beverage,$1.76,V007,Oceanic Vendors
+I10009,PHX_05,Pepsi,Diet Pepsi 500ml,250ml,24,$308.16,$12.84,2024-08-16,250ml,Personal Care,$7.40,V003,Apex Distributors
+I10003,CHI_03,Coca-Cola,Coke Zero 500ml,250ml,7,$79.73,$11.39,2024-01-02,250ml,Personal Care,$6.21,V001,Global Beverages Inc.
+I10014,SD_08,Nestle,Pure Life 1L,1L,28,$175.00,$6.25,2024-09-12,1L,Beverage,$16.19,V008,Summit Traders
+I10007,HOU_04,Pepsi,Pepsi 500ml,500ml,19,$129.77,$6.83,2024-12-03,500ml,Household,$13.93,V008,Summit Traders
+I10013,SD_08,Nestle,Pure Life 1L,500ml,3,$35.40,$11.80,2024-11-03,500ml,Beverage,$2.20,V004,Prime Suppliers
+I10028,PHX_05,Monster,Monster 500ml,500ml,20,$86.20,$4.31,2024-11-17,500ml,Snack,$6.83,V001,Global Beverages Inc.
+I10005,CHI_03,Coca-Cola,Coke Zero 500ml,1L,2,$23.88,$11.94,2024-11-30,1L,Personal Care,$0.98,V001,Global Beverages Inc.
+I10004,NYC_01,Coca-Cola,Coke Zero 500ml,500ml,22,$186.34,$8.47,2024-10-22,500ml,Personal Care,$15.50,V006,NorthStar Imports
+I10029,LA_02,Monster,Monster 500ml,1L,2,$19.58,$9.79,2024-02-25,1L,Household,$0.65,V003,Apex Distributors
+I10005,PHX_05,Coca-Cola,Coke Zero 500ml,1L,20,$191.60,$9.58,2024-12-04,1L,Snack,$21.25,V008,Summit Traders
+I10023,PHI_06,P&G,Tide 1kg,1L,30,$94.50,$3.15,2024-01-19,1L,Beverage,$4.13,V005,Central Wholesale
+I10010,PHI_06,Pepsi,Diet Pepsi 500ml,500ml,29,$366.85,$12.65,2024-07-13,500ml,Beverage,$13.98,V007,Oceanic Vendors
+I10026,LA_02,RedBull,RedBull 250ml,1L,10,$112.40,$11.24,2024-08-29,1L,Snack,$7.78,V002,Continental Foods Ltd.
+I10022,PHX_05,P&G,Tide 1kg,500ml,11,$43.56,$3.96,2024-09-26,500ml,Household,$4.66,V004,Prime Suppliers
+I10022,HOU_04,P&G,Tide 1kg,500ml,20,$126.60,$6.33,2024-01-30,500ml,Beverage,$9.05,V002,Continental Foods Ltd.
+I10015,PHX_05,Unilever,Lifebuoy 250ml,250ml,14,$74.20,$5.30,2024-11-07,250ml,Personal Care,$5.88,V005,Central Wholesale
+I10016,PHI_06,Unilever,Lifebuoy 250ml,500ml,30,$88.50,$2.95,2024-03-07,500ml,Household,$5.23,V008,Summit Traders
+I10015,CHI_03,Unilever,Lifebuoy 250ml,250ml,29,$365.98,$12.62,2024-11-08,250ml,Snack,$16.77,V005,Central Wholesale
+I10006,NYC_01,Pepsi,Pepsi 500ml,250ml,4,$35.48,$8.87,2024-01-13,250ml,Household,$1.86,V002,Continental Foods Ltd.
+I10023,HOU_04,P&G,Tide 1kg,1L,26,$267.02,$10.27,2024-11-11,1L,Household,$8.83,V007,Oceanic Vendors
+I10001,PHI_06,Coca-Cola,Coke Classic 500ml,500ml,12,$151.56,$12.63,2024-10-13,500ml,Snack,$9.91,V001,Global Beverages Inc.
+I10020,HOU_04,Kraft,Oreo Pack 200g,1L,23,$87.86,$3.82,2024-05-24,1L,Personal Care,$2.40,V002,Continental Foods Ltd.
+I10009,PHX_05,Pepsi,Diet Pepsi 500ml,250ml,17,$51.51,$3.03,2024-10-08,250ml,Personal Care,$3.71,V001,Global Beverages Inc.
+I10003,PHI_06,Coca-Cola,Coke Zero 500ml,250ml,11,$55.33,$5.03,2024-07-21,250ml,Beverage,$5.69,V003,Apex Distributors
+I10006,PHI_06,Pepsi,Pepsi 500ml,250ml,27,$166.32,$6.16,2024-06-22,250ml,Household,$7.46,V008,Summit Traders
+I10025,NYC_01,RedBull,RedBull 250ml,500ml,21,$176.40,$8.40,2024-03-10,500ml,Household,$16.00,V003,Apex Distributors
+I10020,SD_08,Kraft,Oreo Pack 200g,1L,29,$86.71,$2.99,2024-10-01,1L,Personal Care,$3.19,V008,Summit Traders
+I10025,SA_07,RedBull,RedBull 250ml,500ml,30,$42.90,$1.43,2024-01-29,500ml,Personal Care,$4.02,V006,NorthStar Imports
+I10017,NYC_01,Unilever,Lifebuoy 250ml,1L,7,$62.72,$8.96,2024-10-22,1L,Personal Care,$4.23,V006,NorthStar Imports
+I10002,CHI_03,Coca-Cola,Coke Classic 500ml,1L,9,$100.08,$11.12,2024-01-16,1L,Personal Care,$10.06,V007,Oceanic Vendors
+I10020,CHI_03,Kraft,Oreo Pack 200g,1L,19,$152.19,$8.01,2024-11-06,1L,Household,$16.26,V003,Apex Distributors
+I10019,LA_02,Kraft,Oreo Pack 200g,500ml,28,$96.88,$3.46,2024-06-06,500ml,Personal Care,$3.02,V001,Global Beverages Inc.
+I10008,SA_07,Pepsi,Pepsi 500ml,1L,3,$12.69,$4.23,2024-09-11,1L,Snack,$0.33,V006,NorthStar Imports
+I10014,PHX_05,Nestle,Pure Life 1L,1L,7,$51.52,$7.36,2024-09-25,1L,Personal Care,$5.86,V003,Apex Distributors
+I10003,PHI_06,Coca-Cola,Coke Zero 500ml,250ml,26,$37.96,$1.46,2024-01-20,250ml,Snack,$1.22,V002,Continental Foods Ltd.
+I10014,NYC_01,Nestle,Pure Life 1L,1L,26,$166.92,$6.42,2024-09-04,1L,Snack,$18.93,V004,Prime Suppliers
+I10010,SD_08,Pepsi,Diet Pepsi 500ml,500ml,24,$114.72,$4.78,2024-09-25,500ml,Personal Care,$8.11,V006,NorthStar Imports
+I10004,LA_02,Coca-Cola,Coke Zero 500ml,500ml,27,$40.23,$1.49,2024-09-21,500ml,Snack,$1.40,V004,Prime Suppliers
+I10023,NYC_01,P&G,Tide 1kg,1L,15,$192.45,$12.83,2024-07-17,1L,Beverage,$22.42,V001,Global Beverages Inc.
+I10009,NYC_01,Pepsi,Diet Pepsi 500ml,250ml,22,$23.10,$1.05,2024-10-31,250ml,Beverage,$2.66,V006,NorthStar Imports
+I10014,NYC_01,Nestle,Pure Life 1L,1L,4,$34.64,$8.66,2024-09-23,1L,Personal Care,$3.70,V001,Global Beverages Inc.
+I10018,PHX_05,Kraft,Oreo Pack 200g,250ml,21,$135.45,$6.45,2024-04-17,250ml,Personal Care,$9.69,V004,Prime Suppliers
+I10006,PHX_05,Pepsi,Pepsi 500ml,250ml,9,$61.74,$6.86,2024-09-29,250ml,Personal Care,$5.35,V008,Summit Traders
+I10021,LA_02,P&G,Tide 1kg,250ml,9,$24.03,$2.67,2024-03-17,250ml,Snack,$0.55,V005,Central Wholesale
+I10003,NYC_01,Coca-Cola,Coke Zero 500ml,250ml,20,$93.80,$4.69,2024-10-13,250ml,Beverage,$8.49,V004,Prime Suppliers
+I10017,PHI_06,Unilever,Lifebuoy 250ml,1L,18,$61.38,$3.41,2024-06-12,1L,Personal Care,$5.36,V003,Apex Distributors
+I10022,PHX_05,P&G,Tide 1kg,500ml,19,$239.97,$12.63,2024-05-05,500ml,Snack,$7.05,V002,Continental Foods Ltd.
+I10009,PHI_06,Pepsi,Diet Pepsi 500ml,250ml,18,$163.08,$9.06,2024-08-15,250ml,Beverage,$10.50,V003,Apex Distributors
+I10000,SD_08,Coca-Cola,Coke Classic 500ml,250ml,29,$330.89,$11.41,2024-12-11,250ml,Beverage,$12.48,V002,Continental Foods Ltd.
+I10012,NYC_01,Nestle,Pure Life 1L,250ml,3,$27.90,$9.30,2024-08-06,250ml,Household,$2.90,V003,Apex Distributors
+I10022,SD_08,P&G,Tide 1kg,500ml,20,$246.60,$12.33,2024-07-01,500ml,Personal Care,$21.78,V006,NorthStar Imports
+I10026,HOU_04,RedBull,RedBull 250ml,1L,23,$160.08,$6.96,2024-12-09,1L,Beverage,$13.09,V008,Summit Traders
+I10018,CHI_03,Kraft,Oreo Pack 200g,250ml,3,$34.26,$11.42,2024-12-23,250ml,Household,$2.64,V002,Continental Foods Ltd.
+I10014,PHX_05,Nestle,Pure Life 1L,1L,22,$29.70,$1.35,2024-11-25,1L,Household,$3.36,V008,Summit Traders
+I10007,HOU_04,Pepsi,Pepsi 500ml,500ml,5,$46.30,$9.26,2024-11-11,500ml,Personal Care,$4.06,V006,NorthStar Imports
+I10012,CHI_03,Nestle,Pure Life 1L,250ml,23,$82.34,$3.58,2024-12-06,250ml,Personal Care,$7.07,V006,NorthStar Imports
+I10014,SD_08,Nestle,Pure Life 1L,1L,1,$5.72,$5.72,2024-02-03,1L,Household,$0.49,V002,Continental Foods Ltd.
+I10011,SD_08,Pepsi,Diet Pepsi 500ml,1L,15,$34.05,$2.27,2024-03-28,1L,Personal Care,$2.92,V006,NorthStar Imports
+I10019,CHI_03,Kraft,Oreo Pack 200g,500ml,17,$220.66,$12.98,2024-02-22,500ml,Household,$5.48,V002,Continental Foods Ltd.
+I10010,LA_02,Pepsi,Diet Pepsi 500ml,500ml,26,$330.72,$12.72,2024-06-03,500ml,Household,$20.07,V007,Oceanic Vendors
+I10018,SA_07,Kraft,Oreo Pack 200g,250ml,8,$91.52,$11.44,2024-11-13,250ml,Snack,$8.99,V003,Apex Distributors
+I10015,SA_07,Unilever,Lifebuoy 250ml,250ml,3,$23.37,$7.79,2024-06-23,250ml,Snack,$2.19,V007,Oceanic Vendors
+I10025,SA_07,RedBull,RedBull 250ml,500ml,19,$219.07,$11.53,2024-06-24,500ml,Snack,$13.23,V003,Apex Distributors
+I10021,LA_02,P&G,Tide 1kg,250ml,24,$117.84,$4.91,2024-12-30,250ml,Household,$10.22,V002,Continental Foods Ltd.
+I10018,SD_08,Kraft,Oreo Pack 200g,250ml,11,$117.48,$10.68,2024-10-11,250ml,Beverage,$11.30,V008,Summit Traders
+I10005,PHX_05,Coca-Cola,Coke Zero 500ml,1L,13,$137.28,$10.56,2024-02-05,1L,Beverage,$8.73,V007,Oceanic Vendors
+I10010,SD_08,Pepsi,Diet Pepsi 500ml,500ml,21,$226.80,$10.80,2024-12-04,500ml,Beverage,$7.26,V002,Continental Foods Ltd.
+I10006,CHI_03,Pepsi,Pepsi 500ml,250ml,29,$218.08,$7.52,2024-10-24,250ml,Beverage,$4.49,V003,Apex Distributors
+I10021,CHI_03,P&G,Tide 1kg,250ml,15,$73.35,$4.89,2024-09-29,250ml,Personal Care,$4.15,V007,Oceanic Vendors
+I10019,SD_08,Kraft,Oreo Pack 200g,500ml,7,$40.18,$5.74,2024-04-15,500ml,Personal Care,$3.60,V005,Central Wholesale
+I10018,PHX_05,Kraft,Oreo Pack 200g,250ml,30,$169.50,$5.65,2024-08-10,250ml,Personal Care,$11.00,V002,Continental Foods Ltd.
+I10018,NYC_01,Kraft,Oreo Pack 200g,250ml,20,$76.80,$3.84,2024-09-18,250ml,Household,$4.40,V003,Apex Distributors
+I10027,PHX_05,Monster,Monster 500ml,250ml,2,$7.44,$3.72,2024-07-08,250ml,Beverage,$0.20,V001,Global Beverages Inc.
+I10022,PHI_06,P&G,Tide 1kg,500ml,4,$32.92,$8.23,2024-05-24,500ml,Beverage,$2.86,V004,Prime Suppliers
+I10013,SA_07,Nestle,Pure Life 1L,500ml,21,$176.82,$8.42,2024-06-11,500ml,Household,$11.73,V007,Oceanic Vendors
+I10012,SA_07,Nestle,Pure Life 1L,250ml,18,$99.90,$5.55,2024-04-18,250ml,Snack,$10.62,V008,Summit Traders
+I10004,HOU_04,Coca-Cola,Coke Zero 500ml,500ml,18,$129.96,$7.22,2024-07-15,500ml,Personal Care,$8.83,V007,Oceanic Vendors
+I10004,PHX_05,Coca-Cola,Coke Zero 500ml,500ml,28,$36.40,$1.30,2024-12-09,500ml,Snack,$1.97,V003,Apex Distributors
+I10000,LA_02,Coca-Cola,Coke Classic 500ml,250ml,21,$116.55,$5.55,2024-01-09,250ml,Snack,$6.98,V008,Summit Traders
+I10021,SA_07,P&G,Tide 1kg,250ml,5,$39.75,$7.95,2024-02-13,250ml,Snack,$2.92,V007,Oceanic Vendors
+I10027,SD_08,Monster,Monster 500ml,250ml,29,$240.12,$8.28,2024-12-22,250ml,Household,$23.17,V003,Apex Distributors
+I10014,SA_07,Nestle,Pure Life 1L,1L,18,$193.50,$10.75,2024-08-18,1L,Household,$17.77,V006,NorthStar Imports
+I10007,CHI_03,Pepsi,Pepsi 500ml,500ml,14,$174.44,$12.46,2024-11-05,500ml,Beverage,$3.81,V008,Summit Traders
+I10027,HOU_04,Monster,Monster 500ml,250ml,23,$76.82,$3.34,2024-09-13,250ml,Personal Care,$1.59,V007,Oceanic Vendors
+I10029,PHI_06,Monster,Monster 500ml,1L,2,$17.52,$8.76,2024-01-20,1L,Household,$1.92,V006,NorthStar Imports
+I10003,SD_08,Coca-Cola,Coke Zero 500ml,250ml,23,$89.93,$3.91,2024-02-10,250ml,Snack,$10.14,V005,Central Wholesale
+I10014,LA_02,Nestle,Pure Life 1L,1L,17,$29.07,$1.71,2024-11-08,1L,Beverage,$3.30,V004,Prime Suppliers
+I10015,LA_02,Unilever,Lifebuoy 250ml,250ml,22,$114.62,$5.21,2024-11-20,250ml,Personal Care,$3.45,V001,Global Beverages Inc.
+I10028,PHI_06,Monster,Monster 500ml,500ml,18,$122.76,$6.82,2024-01-06,500ml,Household,$5.61,V008,Summit Traders
+I10016,SD_08,Unilever,Lifebuoy 250ml,500ml,19,$83.79,$4.41,2024-06-18,500ml,Household,$4.25,V006,NorthStar Imports
+I10025,PHX_05,RedBull,RedBull 250ml,500ml,10,$106.30,$10.63,2024-03-26,500ml,Beverage,$7.86,V005,Central Wholesale
+I10023,PHX_05,P&G,Tide 1kg,1L,2,$9.46,$4.73,2024-11-18,1L,Household,$0.77,V003,Apex Distributors
+I10018,NYC_01,Kraft,Oreo Pack 200g,250ml,22,$210.76,$9.58,2024-05-29,250ml,Beverage,$9.96,V005,Central Wholesale
+I10015,LA_02,Unilever,Lifebuoy 250ml,250ml,5,$29.75,$5.95,2024-09-15,250ml,Beverage,$0.96,V005,Central Wholesale
+I10008,CHI_03,Pepsi,Pepsi 500ml,1L,20,$63.20,$3.16,2024-05-23,1L,Personal Care,$5.57,V005,Central Wholesale
+I10000,LA_02,Coca-Cola,Coke Classic 500ml,250ml,20,$63.40,$3.17,2024-03-30,250ml,Snack,$4.60,V008,Summit Traders
+I10011,CHI_03,Pepsi,Diet Pepsi 500ml,1L,9,$85.50,$9.50,2024-12-24,1L,Snack,$2.62,V008,Summit Traders
+I10005,NYC_01,Coca-Cola,Coke Zero 500ml,1L,11,$85.80,$7.80,2024-02-13,1L,Snack,$3.92,V003,Apex Distributors
+I10026,SD_08,RedBull,RedBull 250ml,1L,25,$313.75,$12.55,2024-07-30,1L,Household,$21.45,V004,Prime Suppliers
+I10021,SD_08,P&G,Tide 1kg,250ml,24,$255.84,$10.66,2024-11-22,250ml,Snack,$19.19,V004,Prime Suppliers
+I10018,PHI_06,Kraft,Oreo Pack 200g,250ml,2,$3.02,$1.51,2024-11-24,250ml,Personal Care,$0.25,V002,Continental Foods Ltd.
+I10001,CHI_03,Coca-Cola,Coke Classic 500ml,500ml,15,$186.15,$12.41,2024-07-23,500ml,Household,$14.92,V005,Central Wholesale
+I10015,HOU_04,Unilever,Lifebuoy 250ml,250ml,13,$140.66,$10.82,2024-12-15,250ml,Household,$15.25,V008,Summit Traders
+I10008,CHI_03,Pepsi,Pepsi 500ml,1L,17,$63.41,$3.73,2024-08-10,1L,Beverage,$2.61,V005,Central Wholesale
+I10029,SD_08,Monster,Monster 500ml,1L,13,$108.16,$8.32,2024-12-13,1L,Personal Care,$6.61,V001,Global Beverages Inc.
+I10003,PHI_06,Coca-Cola,Coke Zero 500ml,250ml,28,$309.96,$11.07,2024-08-09,250ml,Personal Care,$34.10,V006,NorthStar Imports
+I10008,PHX_05,Pepsi,Pepsi 500ml,1L,26,$135.98,$5.23,2024-02-20,1L,Personal Care,$5.94,V007,Oceanic Vendors
+I10014,HOU_04,Nestle,Pure Life 1L,1L,24,$248.64,$10.36,2024-12-10,1L,Snack,$11.81,V006,NorthStar Imports
+I10021,CHI_03,P&G,Tide 1kg,250ml,11,$119.46,$10.86,2024-10-07,250ml,Beverage,$7.45,V001,Global Beverages Inc.
+I10026,LA_02,RedBull,RedBull 250ml,1L,1,$9.00,$9.00,2024-07-29,1L,Beverage,$0.27,V002,Continental Foods Ltd.
+I10021,SD_08,P&G,Tide 1kg,250ml,12,$101.76,$8.48,2024-04-22,250ml,Personal Care,$6.63,V005,Central Wholesale
+I10006,NYC_01,Pepsi,Pepsi 500ml,250ml,1,$8.03,$8.03,2024-11-13,250ml,Beverage,$0.30,V001,Global Beverages Inc.
+I10019,HOU_04,Kraft,Oreo Pack 200g,500ml,20,$196.60,$9.83,2024-11-22,500ml,Beverage,$20.89,V002,Continental Foods Ltd.
+I10002,CHI_03,Coca-Cola,Coke Classic 500ml,1L,13,$46.67,$3.59,2024-12-02,1L,Snack,$1.38,V002,Continental Foods Ltd.
+I10022,CHI_03,P&G,Tide 1kg,500ml,9,$11.43,$1.27,2024-05-30,500ml,Household,$0.96,V002,Continental Foods Ltd.
+I10020,SD_08,Kraft,Oreo Pack 200g,1L,30,$248.40,$8.28,2024-05-21,1L,Household,$18.55,V006,NorthStar Imports
+I10008,CHI_03,Pepsi,Pepsi 500ml,1L,25,$94.25,$3.77,2024-02-07,1L,Personal Care,$5.57,V001,Global Beverages Inc.
+I10012,SA_07,Nestle,Pure Life 1L,250ml,11,$89.32,$8.12,2024-01-31,250ml,Personal Care,$6.22,V005,Central Wholesale
+I10005,SD_08,Coca-Cola,Coke Zero 500ml,1L,3,$38.52,$12.84,2024-09-08,1L,Snack,$1.30,V007,Oceanic Vendors
+I10005,SD_08,Coca-Cola,Coke Zero 500ml,1L,4,$37.32,$9.33,2024-03-14,1L,Household,$2.26,V004,Prime Suppliers
+I10019,LA_02,Kraft,Oreo Pack 200g,500ml,30,$183.90,$6.13,2024-08-14,500ml,Personal Care,$16.87,V002,Continental Foods Ltd.
+I10001,LA_02,Coca-Cola,Coke Classic 500ml,500ml,3,$27.90,$9.30,2024-10-19,500ml,Personal Care,$3.32,V008,Summit Traders
+I10000,SD_08,Coca-Cola,Coke Classic 500ml,250ml,5,$12.65,$2.53,2024-11-30,250ml,Beverage,$0.38,V001,Global Beverages Inc.
+I10021,SA_07,P&G,Tide 1kg,250ml,9,$87.12,$9.68,2024-03-18,250ml,Personal Care,$6.78,V007,Oceanic Vendors
+I10018,NYC_01,Kraft,Oreo Pack 200g,250ml,17,$72.76,$4.28,2024-12-28,250ml,Household,$2.03,V008,Summit Traders
+I10013,SA_07,Nestle,Pure Life 1L,500ml,28,$56.56,$2.02,2024-02-05,500ml,Snack,$6.19,V001,Global Beverages Inc.
+I10012,SD_08,Nestle,Pure Life 1L,250ml,4,$13.16,$3.29,2024-10-17,250ml,Personal Care,$0.69,V006,NorthStar Imports
+I10021,PHX_05,P&G,Tide 1kg,250ml,13,$48.23,$3.71,2024-01-29,250ml,Beverage,$2.68,V006,NorthStar Imports
+I10017,PHI_06,Unilever,Lifebuoy 250ml,1L,3,$5.46,$1.82,2024-08-23,1L,Personal Care,$0.39,V004,Prime Suppliers
+I10005,NYC_01,Coca-Cola,Coke Zero 500ml,1L,13,$23.40,$1.80,2024-12-04,1L,Snack,$2.34,V005,Central Wholesale
+I10022,SA_07,P&G,Tide 1kg,500ml,29,$109.91,$3.79,2024-02-24,500ml,Personal Care,$8.13,V008,Summit Traders
+I10002,SD_08,Coca-Cola,Coke Classic 500ml,1L,24,$277.20,$11.55,2024-04-07,1L,Snack,$23.59,V001,Global Beverages Inc.
+I10006,NYC_01,Pepsi,Pepsi 500ml,250ml,24,$177.36,$7.39,2024-10-30,250ml,Snack,$9.30,V008,Summit Traders
+I10012,LA_02,Nestle,Pure Life 1L,250ml,26,$129.74,$4.99,2024-10-03,250ml,Personal Care,$11.28,V008,Summit Traders
+I10017,SD_08,Unilever,Lifebuoy 250ml,1L,1,$12.92,$12.92,2024-01-19,1L,Personal Care,$1.11,V001,Global Beverages Inc.
+I10010,NYC_01,Pepsi,Diet Pepsi 500ml,500ml,13,$99.84,$7.68,2024-03-01,500ml,Snack,$9.29,V008,Summit Traders
+I10021,CHI_03,P&G,Tide 1kg,250ml,24,$157.68,$6.57,2024-10-23,250ml,Snack,$4.10,V002,Continental Foods Ltd.
+I10001,CHI_03,Coca-Cola,Coke Classic 500ml,500ml,16,$123.84,$7.74,2024-11-30,500ml,Beverage,$14.34,V008,Summit Traders
+I10029,NYC_01,Monster,Monster 500ml,1L,8,$24.72,$3.09,2024-12-25,1L,Snack,$2.20,V001,Global Beverages Inc.
+I10005,NYC_01,Coca-Cola,Coke Zero 500ml,1L,29,$98.60,$3.40,2024-06-06,1L,Beverage,$7.26,V008,Summit Traders
+I10019,CHI_03,Kraft,Oreo Pack 200g,500ml,27,$58.05,$2.15,2024-10-29,500ml,Beverage,$3.78,V002,Continental Foods Ltd.
+I10003,SD_08,Coca-Cola,Coke Zero 500ml,250ml,20,$201.20,$10.06,2024-11-11,250ml,Snack,$11.02,V002,Continental Foods Ltd.
+I10025,HOU_04,RedBull,RedBull 250ml,500ml,14,$125.58,$8.97,2024-06-21,500ml,Household,$12.50,V006,NorthStar Imports
+I10003,CHI_03,Coca-Cola,Coke Zero 500ml,250ml,11,$133.32,$12.12,2024-04-19,250ml,Beverage,$5.79,V003,Apex Distributors
+I10010,LA_02,Pepsi,Diet Pepsi 500ml,500ml,4,$23.12,$5.78,2024-05-20,500ml,Snack,$0.81,V007,Oceanic Vendors
+I10005,PHI_06,Coca-Cola,Coke Zero 500ml,1L,18,$232.20,$12.90,2024-03-25,1L,Household,$26.17,V004,Prime Suppliers
+I10029,NYC_01,Monster,Monster 500ml,1L,5,$37.35,$7.47,2024-02-21,1L,Household,$3.89,V003,Apex Distributors
+I10000,SD_08,Coca-Cola,Coke Classic 500ml,250ml,3,$21.72,$7.24,2024-01-04,250ml,Beverage,$1.79,V003,Apex Distributors
+I10029,LA_02,Monster,Monster 500ml,1L,23,$47.38,$2.06,2024-11-29,1L,Personal Care,$4.53,V007,Oceanic Vendors
+I10022,SD_08,P&G,Tide 1kg,500ml,23,$57.96,$2.52,2024-03-05,500ml,Snack,$5.95,V003,Apex Distributors
+I10020,PHX_05,Kraft,Oreo Pack 200g,1L,17,$176.29,$10.37,2024-08-18,1L,Household,$16.02,V004,Prime Suppliers
